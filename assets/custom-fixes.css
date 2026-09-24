@@ -1,0 +1,131 @@
+/* Local overrides for the exported Elementor site. Loaded last in <head>. */
+
+/* Footer "Contact us" column: the exported layout squeezed this column to ~50px
+   (400px left margin) and absolutely positioned the address and social icons on
+   top of each other. Reset those so the widgets stack normally. */
+#footer .elementor-element-290f54b > .elementor-element-populated {
+  margin: 0 !important;
+  padding: 0 !important;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-items: flex-start;
+}
+
+#footer .elementor-element-0c2a1c3,
+#footer .elementor-element-1c7b4ca,
+#footer .elementor-element-06d3449 {
+  position: static !important;
+  inset: auto !important;
+  width: auto !important;
+  max-width: 100% !important;
+  margin: 0 0 18px !important;
+  padding: 0 !important;
+  transform: none !important;
+}
+
+#footer .elementor-element-06d3449 { margin: 6px 0 0 !important; }
+
+@media (max-width: 767px) {
+  #footer .elementor-element-290f54b { margin-top: 24px; }
+}
+
+@media (min-width: 1025px) {
+  #footer .elementor-element-5441921 { width: 62%; }
+  #footer .elementor-element-290f54b { width: 38%; padding-left: 60px; }
+}
+
+/* "List of the largest brands" logo carousel (home page).
+   The carousel section is pulled up by -90px so the logos straddle the divider
+   line; that only works when the heading keeps its 70px bottom margin. Elementor
+   sets 70px only up to 1540px and leaves -10px above that, so on wide screens or
+   when zoomed out (wider CSS viewport) the logos slide over the heading. Keep the
+   same spacing at every desktop width; tablet/mobile values stay as designed. */
+@media (min-width: 1025px) {
+  .elementor-2550 .elementor-element.elementor-element-f64ccf0 > .elementor-widget-container {
+    margin-bottom: 70px;
+  }
+}
+/* Even spacing around the brands section: the grey services section above had
+   130px of empty bottom padding on wide screens, while the logos below sat only
+   ~10px from the black section. Use the same range above and below. */
+.elementor-2550 .elementor-element.elementor-element-7f61c30 { padding-bottom: clamp(40px, 4vw, 70px); }
+.elementor-2550 .elementor-element.elementor-element-1a8860f { padding-bottom: clamp(40px, 4vw, 70px); }
+
+/* On phones the heading wraps to two lines, so it needs more room above the pulled-up logos. */
+@media (max-width: 767px) {
+  .elementor-2550 .elementor-element.elementor-element-f64ccf0 > .elementor-widget-container {
+    margin-bottom: 100px;
+  }
+}
+
+/* The widget had a stray 20px left margin, shifting the logos off-centre. */
+.elementor-2550 .elementor-element.elementor-element-5503e2d { margin-left: 0; margin-right: 0; }
+
+/* Brand logos: continuous scroll. Two identical tracks slide left by one track
+   width for a seamless loop; each track repeats the 4 logos 3x to fill wide screens. */
+.brand-marquee {
+  --gap: clamp(32px, 5vw, 72px);
+  display: flex;
+  gap: var(--gap);
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+}
+.brand-marquee-track {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: var(--gap);
+  min-width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  animation: brand-marquee 40s linear infinite;
+}
+.brand-marquee:hover .brand-marquee-track { animation-play-state: paused; }
+@keyframes brand-marquee { to { transform: translateX(calc(-100% - var(--gap))); } }
+.brand-logo { flex: none; width: clamp(180px, 18vw, 284px); margin: 0; padding: 0; }
+.brand-logo::before { display: none; }
+.brand-logo img { display: block; width: 100%; height: auto; }
+
+@media (prefers-reduced-motion: reduce) {
+  .brand-marquee { -webkit-mask-image: none; mask-image: none; }
+  .brand-marquee-track { animation: none; flex-wrap: wrap; justify-content: center; }
+  .brand-marquee-track[aria-hidden="true"] { display: none; }
+  .brand-logo:nth-child(n+5) { display: none; }
+}
+
+/* About Us - "Our Vision" / "Our Mision" cards.
+   Each card is fixed at 50% width with shrinking disabled, and an empty spacer
+   container (f6b8f51) sits between them, so the pair was ~96px wider than the row
+   and the Mission card ran off the right edge. Lay them out as an equal two-column
+   grid instead, and give the heading and paragraph the same inner padding. */
+.elementor-2201 .elementor-element-3c15683 > .e-con-inner {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(24px, 3vw, 48px);
+  align-items: stretch;
+}
+.elementor-2201 .elementor-element-3c15683 .elementor-element-f6b8f51 { display: none; }
+.elementor-2201 .elementor-element.elementor-element-50f1ce2,
+.elementor-2201 .elementor-element.elementor-element-bdae35a {
+  width: auto;
+  max-width: none;
+  margin: 0 0 0 9px; /* room for the 9px left accent shadow */
+  padding: clamp(24px, 2.5vw, 36px);
+  justify-content: flex-start;
+  gap: 14px;
+}
+.elementor-2201 .elementor-element-50f1ce2 > .elementor-widget,
+.elementor-2201 .elementor-element-bdae35a > .elementor-widget { margin: 0; padding: 0; width: 100%; }
+.elementor-2201 .elementor-element-50f1ce2 .elementor-widget-container,
+.elementor-2201 .elementor-element-bdae35a .elementor-widget-container { margin: 0; padding: 0; }
+.elementor-2201 .elementor-element-50f1ce2 p,
+.elementor-2201 .elementor-element-bdae35a p { margin: 0; }
+@media (max-width: 767px) {
+  .elementor-2201 .elementor-element-3c15683 > .e-con-inner { grid-template-columns: minmax(0, 1fr); width: auto; max-width: none; margin-left: 6px; margin-right: 6px; }
+}
+
+/* About Us brand logos: same continuous scroll as the home page (styles above);
+   just give the strip breathing room within its text column. */
+.elementor-element-02d7193 .brand-marquee { padding: clamp(16px, 2vw, 28px) 0; }

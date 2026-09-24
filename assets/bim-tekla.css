@@ -1,0 +1,183 @@
+/* BIM / TEKLA Services page. Uses the site's palette and Poppins type:
+   #200233 headings, #757575 body, #FF5E5E subtitles, #F8955B accent. */
+.bim-page {
+  --bim-ink: #200233;
+  --bim-text: #757575;
+  --bim-coral: #FF5E5E;
+  --bim-orange: #F8955B;
+  --bim-soft: #F6F6F6;
+  --bim-line: #E6E3EA;
+  --bim-radius: 16px;
+  font-family: 'Poppins', sans-serif;
+  color: var(--bim-text);
+  overflow-x: clip;
+}
+.bim-page *, .bim-page *::before, .bim-page *::after { box-sizing: border-box; }
+.bim-page img { display: block; max-width: 100%; height: auto; }
+.bim-page figure { margin: 0; }
+.bim-page ul { margin: 0; padding: 0; list-style: none; }
+.bim-page h2, .bim-page h3, .bim-page h4 { color: var(--bim-ink); margin: 0; }
+.bim-page p { margin: 0 0 1em; }
+
+.bim-wrap { width: 100%; max-width: 1320px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 40px); }
+.bim-section { padding: clamp(56px, 8vw, 100px) 0; }
+.bim-alt { background: var(--bim-soft); }
+
+.bim-head { max-width: 820px; margin: 0 auto clamp(32px, 4vw, 52px); text-align: center; }
+.bim-eyebrow { display: inline-block; color: var(--bim-coral); font-size: 15px; font-weight: 500; letter-spacing: .04em; margin-bottom: 8px; }
+.bim-title { font-size: clamp(28px, 3.4vw, 40px); font-weight: 600; line-height: 1.3; }
+.bim-subtitle { font-size: clamp(22px, 2.2vw, 28px); font-weight: 600; line-height: 1.35; margin-bottom: 16px !important; }
+.bim-lead { font-size: clamp(16px, 1.3vw, 18px); line-height: 1.7; }
+
+/* 1. Intro */
+.bim-split { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 72px); align-items: center; }
+.bim-split .bim-title { margin-bottom: 28px !important; }
+.bim-split-media img { width: 100%; border-radius: var(--bim-radius); box-shadow: 0 20px 50px rgba(32, 2, 51, .12); }
+.bim-pill-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px !important; }
+.bim-pill-links a { display: inline-block; padding: 10px 18px; border: 1px solid var(--bim-ink); border-radius: 999px; color: var(--bim-ink); font-size: 14px; font-weight: 500; text-decoration: none; transition: background .3s, color .3s, border-color .3s; }
+.bim-pill-links a:hover, .bim-pill-links a:focus-visible { background: var(--bim-orange); border-color: var(--bim-orange); color: #fff; }
+
+/* 2. Capability rows: text + the PDF diagram */
+.bim-cap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: clamp(28px, 5vw, 64px); align-items: center; padding: clamp(32px, 4vw, 56px) 0; scroll-margin-top: 90px; }
+.bim-cap + .bim-cap { border-top: 1px solid var(--bim-line); }
+.bim-cap:first-child { padding-top: 0; }
+.bim-cap:last-child { padding-bottom: 0; }
+.bim-cap-rev .bim-cap-text { order: 2; }
+.bim-cap .bim-eyebrow { font-size: 14px; font-weight: 600; color: var(--bim-orange); }
+.bim-cap-cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.bim-cap-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.bim-cap-cols h4 { font-size: 16px; font-weight: 600; margin-bottom: 12px !important; }
+.bim-cap-cols .bim-list li { font-size: 14px; }
+.bim-cap-media { background: #fff; border-radius: var(--bim-radius); padding: clamp(10px, 1.5vw, 18px); box-shadow: 0 10px 30px rgba(32, 2, 51, .06); }
+.bim-cap-media img { width: 100%; border-radius: 8px; }
+.bim-cap-media-narrow { max-width: 540px; justify-self: center; width: 100%; }
+
+.bim-list li { position: relative; padding-left: 24px; margin: 0 0 10px; line-height: 1.55; }
+.bim-list li:last-child { margin-bottom: 0; }
+.bim-list li::before { content: ""; position: absolute; left: 0; top: .5em; width: 9px; height: 9px; border-radius: 50%; background: var(--bim-orange); }
+.bim-list-cols { columns: 2; column-gap: 40px; margin-top: 24px !important; }
+.bim-list-cols li { break-inside: avoid; }
+
+/* Grids */
+.bim-grid { display: grid; gap: clamp(16px, 2vw, 28px); }
+.bim-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+/* 3. Why choose */
+.bim-dark { background: var(--bim-ink); }
+.bim-dark .bim-title { color: #fff; }
+.bim-grid-why { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.bim-why { grid-column: span 2; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); border-radius: var(--bim-radius); padding: 28px; }
+.bim-why:nth-child(4), .bim-why:nth-child(5) { grid-column: span 3; }
+.bim-why h3 { color: #fff !important; font-size: 20px; font-weight: 600; margin-bottom: 10px !important; }
+.bim-why h3::before { content: ""; display: block; width: 36px; height: 3px; background: var(--bim-orange); margin-bottom: 16px; }
+.bim-why p { color: rgba(255,255,255,.75); margin: 0; line-height: 1.65; }
+
+/* 4. Featured + industries */
+.bim-featured { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 72px); align-items: start; }
+.bim-industries { background: var(--bim-soft); border-radius: var(--bim-radius); padding: clamp(24px, 3vw, 36px); }
+.bim-chips { display: flex; flex-wrap: wrap; gap: 10px; }
+.bim-chips li { padding: 9px 18px; border-radius: 999px; background: #fff; border: 1px solid var(--bim-orange); color: var(--bim-ink); font-size: 14px; font-weight: 500; }
+
+/* 5–6. Project cards */
+.bim-project { display: flex; flex-direction: column; background: #fff; border-radius: var(--bim-radius); overflow: hidden; box-shadow: 0 10px 30px rgba(32, 2, 51, .06); transition: transform .35s, box-shadow .35s; }
+.bim-section:not(.bim-alt) .bim-project { border: 1px solid var(--bim-line); }
+.bim-project:hover { transform: translateY(-4px); box-shadow: 0 18px 40px rgba(32, 2, 51, .12); }
+.bim-project figure { aspect-ratio: 4 / 3; overflow: hidden; background: #0b0b0b; }
+.bim-project figure img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s; }
+.bim-project:hover figure img { transform: scale(1.04); }
+.bim-project-tekla figure img { object-fit: contain; }
+.bim-project-body { padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+.bim-project-body h3 { font-size: 19px; font-weight: 600; line-height: 1.4; }
+.bim-project-loc { color: var(--bim-ink); font-weight: 500; font-size: 14px; margin: 0 !important; }
+.bim-project-scope { font-size: 14px; line-height: 1.6; margin: 0 !important; }
+.bim-status { align-self: flex-start; padding: 4px 12px; border-radius: 999px; background: #e8f6ee; color: #1f7a45; font-size: 12px; font-weight: 600; letter-spacing: .02em; }
+.bim-status.is-ongoing { background: #fff1e8; color: #b4541a; }
+.bim-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px !important; }
+.bim-tags li { padding: 4px 10px; border-radius: 6px; background: #F1EEF4; color: var(--bim-ink); font-size: 13px; line-height: 1.4; }
+
+/* 7. Tools: two identical tracks slide left by one track width for a seamless loop. */
+.bim-marquee {
+  --gap: clamp(14px, 2vw, 24px);
+  display: flex;
+  gap: var(--gap);
+  overflow: hidden;
+  padding: 10px 0 18px;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+}
+.bim-page .bim-marquee-track {
+  display: flex;
+  flex: none;
+  gap: var(--gap);
+  min-width: 100%;
+  animation: bim-marquee 45s linear infinite;
+}
+.bim-marquee:hover .bim-marquee-track,
+.bim-marquee:focus-within .bim-marquee-track { animation-play-state: paused; }
+@keyframes bim-marquee { to { transform: translateX(calc(-100% - var(--gap))); } }
+
+.bim-tool {
+  flex: none;
+  width: clamp(150px, 16vw, 200px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 22px 18px 16px;
+  background: #fff;
+  border: 1px solid var(--bim-line);
+  border-radius: var(--bim-radius);
+  box-shadow: 0 8px 22px rgba(32, 2, 51, .05);
+  transition: transform .35s, box-shadow .35s, border-color .35s;
+}
+.bim-tool:hover { transform: translateY(-4px); border-color: var(--bim-orange); box-shadow: 0 14px 30px rgba(32, 2, 51, .1); }
+.bim-page .bim-tool img { width: auto; max-width: 100%; height: 64px; object-fit: contain; }
+.bim-tool span { color: var(--bim-ink); font-size: 13px; font-weight: 500; line-height: 1.3; text-align: center; }
+
+@media (prefers-reduced-motion: reduce) {
+  .bim-marquee { flex-wrap: wrap; justify-content: center; -webkit-mask-image: none; mask-image: none; }
+  .bim-page .bim-marquee-track { animation: none; flex-wrap: wrap; justify-content: center; min-width: 0; }
+  .bim-marquee-track[aria-hidden="true"] { display: none; }
+}
+
+/* 8. Contact */
+.bim-cta { background: var(--bim-ink); text-align: center; }
+.bim-cta .bim-title { color: #fff; margin-bottom: 14px !important; }
+.bim-contact { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 28px; margin: 8px 0 30px !important; }
+.bim-contact a { color: #fff; text-decoration: none; font-weight: 500; }
+.bim-contact a:hover, .bim-contact a:focus-visible { color: var(--bim-orange); }
+.bim-btn { display: inline-block; padding: 14px 34px; border-radius: 999px; background: var(--bim-orange); color: #fff !important; font-weight: 600; text-decoration: none; transition: background .3s, color .3s; }
+.bim-btn:hover, .bim-btn:focus-visible { background: #fff; color: var(--bim-ink) !important; }
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .bim-split, .bim-featured, .bim-cap { grid-template-columns: minmax(0, 1fr); }
+  .bim-cap-rev .bim-cap-text { order: 0; }
+  .bim-grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .bim-grid-why { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .bim-why, .bim-why:nth-child(4) { grid-column: auto; }
+  .bim-why:nth-child(5) { grid-column: 1 / -1; }
+}
+@media (max-width: 767px) {
+  .bim-grid-3, .bim-grid-why { grid-template-columns: minmax(0, 1fr); }
+  .bim-why:nth-child(5) { grid-column: auto; }
+  .bim-cap-cols { grid-template-columns: minmax(0, 1fr); }
+  .bim-list-cols { columns: 1; }
+}
+@media (min-width: 480px) and (max-width: 767px) {
+  .bim-cap-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bim-page * { transition: none !important; }
+}
+
+/* ---- Motion ----
+   Scroll reveals come from assets/motion.css + assets/reveal.js. The card lift uses
+   "translate" so it never fights the reveal's transform. */
+.bim-page { --reveal-radius: 8px; }
+.bim-page .bim-grid > .bim-project { transition: opacity .8s cubic-bezier(.2, .7, .2, 1), transform .8s cubic-bezier(.2, .7, .2, 1), translate .35s ease, box-shadow .35s; transition-delay: var(--reveal-delay, 0ms), var(--reveal-delay, 0ms), 0s, 0s; }
+.bim-page .bim-grid > .bim-project:hover { transform: none; translate: 0 -4px; }
+@media (prefers-reduced-motion: reduce) {
+  .bim-page .bim-grid > .bim-project:hover { translate: none; }
+}
