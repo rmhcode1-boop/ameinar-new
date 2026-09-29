@@ -18,16 +18,16 @@
 }
 .ameinar-cta-btn svg { width: 14px; height: 14px; flex: none; }
 .ameinar-cta-btn--filled {
-  background: #200233;
+  background: #0b4a8c;
   color: #fff;
 }
-.ameinar-cta-btn--filled:hover { background: #3a1258; transform: translateY(-2px); box-shadow: 0 10px 24px rgba(32, 2, 51, .25); }
+.ameinar-cta-btn--filled:hover { background: #0f5aa8; transform: translateY(-2px); box-shadow: 0 10px 24px rgba(11, 74, 140, .3); }
 .ameinar-cta-btn--outline {
   background: transparent;
-  color: #200233;
-  border: 1.5px solid #d8d3dd;
+  color: #0b4a8c;
+  border: 1.5px solid #0b4a8c;
 }
-.ameinar-cta-btn--outline:hover { background: #200233; border-color: #200233; color: #fff; transform: translateY(-2px); }
+.ameinar-cta-btn--outline:hover { background: #0b4a8c; border-color: #0b4a8c; color: #fff; transform: translateY(-2px); }
 
 /* Navbar button */
 #header .ameinar-nav-cta {
@@ -59,17 +59,22 @@
   gap: 14px;
   margin-top: 24px;
 }
+.elementor-2550 .ameinar-heading-accent {
+  color: #0b4a8c;
+}
 .elementor-2550 .elementor-element-43fea66 {
   display: flex;
   align-items: stretch;
 }
+/* Diagonal-cut photo, matching the reference's angled hero split instead of a
+   rounded card. */
 .elementor-2550 .ameinar-hero-media {
   position: relative;
   width: 100%;
   aspect-ratio: 3 / 2;
-  border-radius: 18px;
   overflow: hidden;
   isolation: isolate;
+  clip-path: polygon(6% 0, 100% 0, 100% 100%, 0 100%);
 }
 .elementor-2550 .ameinar-hero-media img {
   width: 100%;
@@ -77,14 +82,7 @@
   object-fit: cover;
   display: block;
 }
-.elementor-2550 .ameinar-hero-media::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  background: linear-gradient(100deg, rgba(246, 246, 246, .9) 0%, rgba(246, 246, 246, 0) 26%);
-}
 @media (max-width: 767px) {
-  .elementor-2550 .ameinar-hero-media { aspect-ratio: 4 / 3; margin-top: 28px; }
+  .elementor-2550 .ameinar-hero-media { aspect-ratio: 4 / 3; margin-top: 28px; clip-path: none; }
   .elementor-2550 .ameinar-hero-ctas { margin-top: 18px; }
 }
