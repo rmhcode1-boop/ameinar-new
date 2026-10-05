@@ -7,6 +7,7 @@ Thumbs.db
 wordpress-export/
 wp-plugin-build/
 elementor-export/
+services-images/
 *.zip
 
 .vercel
