@@ -6,6 +6,7 @@ to-html/
 Thumbs.db
 wordpress-export/
 wp-plugin-build/
+elementor-export/
 *.zip
 
 .vercel
