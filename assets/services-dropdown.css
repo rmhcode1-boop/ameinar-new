@@ -1,0 +1,49 @@
+/* Services dropdown (Architectural / Structural / MEP) */
+.wdt-primary-nav > li.ameinar-dd { position: relative; }
+.ameinar-submenu { position: absolute; top: 100%; left: 0; min-width: 230px; margin: 0; padding: 10px 0; list-style: none; background: #fff; border-radius: 10px; box-shadow: 0 16px 40px rgba(32,2,51,.18); opacity: 0; visibility: hidden; transform: translateY(8px); transition: opacity .2s, transform .2s, visibility .2s; z-index: 9999; }
+.ameinar-dd:hover > .ameinar-submenu, .ameinar-dd:focus-within > .ameinar-submenu, .ameinar-dd.is-open > .ameinar-submenu { opacity: 1; visibility: visible; transform: none; }
+.ameinar-submenu li { display: block; margin: 0; padding: 0; }
+.ameinar-submenu a { display: block; padding: 11px 22px; color: #200233 !important; font-size: 15px; font-weight: 500; white-space: nowrap; text-decoration: none; }
+.ameinar-submenu a:hover, .ameinar-submenu a:focus-visible { background: #FFF1EA; color: #FF5E5E !important; }
+.ameinar-dd > a::after { content: ""; display: inline-block; width: 6px; height: 6px; margin-left: 8px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-3px) rotate(45deg); }
+@media (max-width: 1024px) {
+  .ameinar-submenu { position: static; opacity: 1; visibility: visible; transform: none; box-shadow: none; background: transparent; padding: 0 0 0 16px; display: none; }
+  .ameinar-dd.is-open > .ameinar-submenu { display: block; }
+  .ameinar-submenu a { color: inherit !important; }
+}
+
+/* Architectural BIM flyout (right side) */
+.ameinar-submenu li.ameinar-sub { position: relative; }
+.ameinar-sub > a { padding-right: 40px !important; }
+.ameinar-sub > a::after { content: ""; position: absolute; right: 20px; top: 50%; width: 6px; height: 6px; border-right: 2px solid currentColor; border-top: 2px solid currentColor; transform: translateY(-50%) rotate(45deg); }
+.ameinar-flyout { position: absolute; top: -10px; left: 100%; min-width: 290px; margin: 0; padding: 10px 0; list-style: none; background: #fff; border-radius: 10px; box-shadow: 0 16px 40px rgba(32,2,51,.18); opacity: 0; visibility: hidden; transform: translateX(8px); transition: opacity .2s, transform .2s, visibility .2s; }
+.ameinar-sub:hover > .ameinar-flyout, .ameinar-sub:focus-within > .ameinar-flyout { opacity: 1; visibility: visible; transform: none; }
+@media (max-width: 1024px) {
+  .ameinar-sub > a::after { display: none; }
+  .ameinar-flyout { position: static; opacity: 1; visibility: visible; transform: none; box-shadow: none; background: transparent; padding: 0 0 0 16px; min-width: 0; }
+  .ameinar-flyout a { white-space: normal; }
+}
+
+/* fixes: flyout width fits longest label; single arrow (theme already adds one) */
+.ameinar-flyout { width: max-content !important; min-width: 300px; max-width: none !important; }
+.ameinar-flyout li, .ameinar-flyout a { white-space: nowrap; }
+.ameinar-sub > a::after { display: none !important; }
+@media (max-width: 1024px) { .ameinar-flyout { width: auto !important; } .ameinar-flyout li, .ameinar-flyout a { white-space: normal; } }
+
+/* flyout: box ends where the text ends */
+.ameinar-flyout { width: auto !important; min-width: 0 !important; right: auto !important; display: block; }
+.ameinar-flyout li { width: auto !important; min-width: 0 !important; }
+.ameinar-flyout a { display: block; padding: 11px 36px 11px 24px !important; }
+.ameinar-sub { position: relative; }
+.ameinar-sub:hover > .ameinar-flyout { width: max-content !important; }
+
+/* keep the 5 topics' original spacing (36px side padding, same row height) */
+.ameinar-flyout a { padding: 12px 36px !important; }
+
+/* force the 5 topics line by line on every page */
+.ameinar-flyout { display: flex !important; flex-direction: column !important; flex-wrap: nowrap !important; align-items: stretch !important; }
+.ameinar-flyout > li { display: block !important; float: none !important; width: 100% !important; flex: none !important; }
+.ameinar-flyout > li > a { display: block !important; width: 100% !important; }
+
+/* keep labels exactly as written (theme capitalises words) */
+.ameinar-submenu a, .ameinar-submenu a span { text-transform: none !important; }
