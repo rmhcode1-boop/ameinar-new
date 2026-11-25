@@ -47,3 +47,6 @@
 
 /* keep labels exactly as written (theme capitalises words) */
 .ameinar-submenu a, .ameinar-submenu a span { text-transform: none !important; }
+
+/* only one dropdown arrow beside "Services" (hide the theme's thin one) */
+.ameinar-dd > a > span::after { display: none !important; }

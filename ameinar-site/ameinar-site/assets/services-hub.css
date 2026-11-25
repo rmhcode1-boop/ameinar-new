@@ -1,0 +1,119 @@
+/* Services page: one long page combining the full content of all four service
+   sections. Site palette and type: #200233 headings, #757575 body, #FF5E5E
+   subtitles, #F8955B accent, Poppins. Each service section brings its own
+   scoped stylesheet (service-pages.css, supplier-quality.css, bim-tekla.css);
+   this file only styles the page-level jump nav and the divider before each
+   section. */
+.svh-page {
+  --svh-ink: #200233;
+  --svh-text: #757575;
+  --svh-coral: #FF5E5E;
+  --svh-orange: #F8955B;
+  --svh-soft: #F6F6F6;
+  --svh-line: #E6E3EA;
+  font-family: 'Poppins', sans-serif;
+  color: var(--svh-text);
+}
+.svh-page *, .svh-page *::before, .svh-page *::after { box-sizing: border-box; }
+
+/* Jump nav: quick links to each section further down the same page. */
+.svh-jumpnav {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: #fff;
+  border-bottom: 1px solid var(--svh-line);
+}
+.svh-jumpnav-inner {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 14px clamp(16px, 4vw, 40px);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+.svh-jumpnav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 18px;
+  border-radius: 999px;
+  border: 1px solid var(--svh-ink);
+  color: var(--svh-ink);
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background .3s, color .3s, border-color .3s;
+  white-space: nowrap;
+}
+.svh-jumpnav a::before {
+  content: attr(data-num);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px; height: 20px;
+  border-radius: 50%;
+  background: var(--svh-soft);
+  color: var(--svh-ink);
+  font-size: 11px;
+  font-weight: 700;
+}
+.svh-jumpnav a:hover, .svh-jumpnav a:focus-visible {
+  background: var(--svh-orange);
+  border-color: var(--svh-orange);
+  color: #fff;
+}
+.svh-jumpnav a:hover::before { background: rgba(255,255,255,.25); color: #fff; }
+
+/* Divider / heading placed before each of the 4 service sections. */
+.svh-service-head {
+  background: #fff;
+  text-align: center;
+  padding: clamp(48px, 6vw, 72px) clamp(16px, 4vw, 40px) clamp(20px, 3vw, 32px);
+  scroll-margin-top: 64px;
+}
+.svh-service-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px; height: 52px;
+  border-radius: 50%;
+  background: var(--svh-ink);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+.svh-service-eyebrow {
+  display: block;
+  color: var(--svh-coral);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+.svh-service-title {
+  color: var(--svh-ink);
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(26px, 3vw, 38px);
+  font-weight: 600;
+  line-height: 1.25;
+  margin: 0;
+}
+.svh-service-rule {
+  width: 64px;
+  height: 3px;
+  background: var(--svh-orange);
+  border: none;
+  margin: 22px auto 0;
+  border-radius: 3px;
+}
+
+@media (max-width: 640px) {
+  .svh-jumpnav-inner { justify-content: flex-start; overflow-x: auto; flex-wrap: nowrap; -webkit-overflow-scrolling: touch; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .svh-jumpnav a { transition: none; }
+}

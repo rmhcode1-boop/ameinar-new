@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ameinar - Page Banners (About, Services, Contact)</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  /* ===== Ameinar page banners =====
+     Usage: copy one <section class="am-banner ..."> plus this <style> block
+     into an Elementor HTML widget. If the images don't load, replace the
+     --am-img URLs with the full media-library URLs of your site. */
+  .am-banner {
+    position: relative;
+    width: 100%;
+    min-height: 360px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    font-family: "Poppins", sans-serif;
+    background: #0e1a2b var(--am-img) center center / cover no-repeat;
+    overflow: hidden;
+  }
+  .am-banner::before {            /* dark overlay for text contrast */
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(10,20,40,.35), rgba(10,20,40,.55));
+  }
+  .am-banner__inner { position: relative; z-index: 1; padding: 40px 16px; }
+  .am-banner__title {
+    margin: 0 0 18px;
+    font-size: clamp(36px, 5vw, 60px);
+    font-weight: 700;
+    line-height: 1.1;
+    color: #fff;
+  }
+  .am-banner__crumbs {
+    display: inline-flex;
+    gap: 10px;
+    align-items: center;
+    font-size: 18px;
+    font-weight: 500;
+  }
+  .am-banner__crumbs a { color: #fff; text-decoration: none; }
+  .am-banner__crumbs a:hover { text-decoration: underline; }
+  .am-banner__crumbs .sep { color: #ff5a5f; }
+
+  .am-banner--about    { --am-img: url("assets/wp-content/uploads/2025/07/about-us-banner-engineers-blueprint.jpg"); }
+  .am-banner--services { --am-img: url("assets/wp-content/uploads/2025/07/services-banner-global-engineering.jpg"); }
+  .am-banner--contact  { --am-img: url("assets/wp-content/uploads/2025/07/contact-us-banner-port-sunset.jpg"); }
+
+  @media (max-width: 767px) {
+    .am-banner { min-height: 240px; }
+    .am-banner__crumbs { font-size: 15px; }
+  }
+</style>
+</head>
+<body style="margin:0">
+
+<!-- ABOUT US BANNER -->
+<section class="am-banner am-banner--about">
+  <div class="am-banner__inner">
+    <h1 class="am-banner__title">About Us</h1>
+    <div class="am-banner__crumbs"><a href="index.html">Home</a><span class="sep">/</span><span>About Us</span></div>
+  </div>
+</section>
+
+<!-- SERVICES BANNER -->
+<section class="am-banner am-banner--services">
+  <div class="am-banner__inner">
+    <h1 class="am-banner__title">Services</h1>
+    <div class="am-banner__crumbs"><a href="index.html">Home</a><span class="sep">/</span><span>Services</span></div>
+  </div>
+</section>
+
+<!-- CONTACT US BANNER -->
+<section class="am-banner am-banner--contact">
+  <div class="am-banner__inner">
+    <h1 class="am-banner__title">Contact Us</h1>
+    <div class="am-banner__crumbs"><a href="index.html">Home</a><span class="sep">/</span><span>Contact Us</span></div>
+  </div>
+</section>
+
+</body>
+</html>

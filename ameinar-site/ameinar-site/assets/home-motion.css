@@ -1,0 +1,41 @@
+/* Home page motion. The page's Elementor sections already animate in, but the
+   theme turns fadeInLeft/fadeInRight into a 100px slide squeezed into 380ms with a
+   sharp ease, which looks abrupt. Swap those for short, eased entrances, and
+   stagger the cards inside the animated sections. Home page only. */
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+
+  /* Same Elementor triggers, shorter travel and a smooth ease-out. The theme
+     (goat base.css) forces these with !important as a 380ms snap, so match it. */
+  .elementor-2550 .animated.fadeInLeft,
+  .elementor-2550 .animated.fadeInRight,
+  .elementor-2550 .animated.zoomIn {
+    animation-duration: .9s !important;
+    animation-timing-function: cubic-bezier(.2, .7, .2, 1) !important;
+  }
+  .elementor-2550 .animated.fadeInLeft  { animation-name: home-in-left !important; }
+  .elementor-2550 .animated.fadeInRight { animation-name: home-in-right !important; }
+  .elementor-2550 .animated.zoomIn      { animation-name: home-zoom-in !important; }
+
+  /* Cards enter one after another once their section is revealed.
+     (Only the card content moves; the carousels' own sliding is untouched.) */
+  .elementor-2550 .animated .wdt-flex-banner-option,
+  .elementor-2550 .animated .wdt-image-box-wrapper .wdt-content-item,
+  .elementor-2550 .animated .wdt-icon-box-wrapper .wdt-content-item {
+    animation: home-rise .8s cubic-bezier(.2, .7, .2, 1) both;
+  }
+  .elementor-2550 .animated .wdt-flex-banner-option:nth-child(2),
+  .elementor-2550 .animated .swiper-slide:nth-child(2) .wdt-content-item { animation-delay: .1s; }
+  .elementor-2550 .animated .wdt-flex-banner-option:nth-child(3),
+  .elementor-2550 .animated .swiper-slide:nth-child(3) .wdt-content-item { animation-delay: .2s; }
+  .elementor-2550 .animated .wdt-flex-banner-option:nth-child(4),
+  .elementor-2550 .animated .swiper-slide:nth-child(4) .wdt-content-item { animation-delay: .3s; }
+  .elementor-2550 .animated .swiper-slide:nth-child(n+5) .wdt-content-item { animation-delay: .4s; }
+
+}
+
+@keyframes home-in-left  { from { opacity: 0; transform: translate3d(-40px, 0, 0); } to { opacity: 1; transform: none; } }
+@keyframes home-in-right { from { opacity: 0; transform: translate3d(40px, 0, 0); }  to { opacity: 1; transform: none; } }
+@keyframes home-zoom-in  { from { opacity: 0; transform: scale(.9); }                to { opacity: 1; transform: none; } }
+@keyframes home-rise     { from { opacity: 0; transform: translate3d(0, 24px, 0); }  to { opacity: 1; transform: none; } }

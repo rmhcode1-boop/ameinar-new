@@ -1,0 +1,25 @@
+/* Contact Us page motion. The page's Elementor widgets already have entrance
+   animations configured (fadeInLeft/fadeInRight/zoomIn), but the theme forces
+   them into a 100px slide squeezed into 380ms with a sharp ease, which looks
+   abrupt. Swap those for short, eased entrances - same treatment already
+   applied to the home page in assets/home-motion.css. Contact Us page only. */
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+
+  /* Same Elementor triggers, shorter travel and a smooth ease-out. The theme
+     (goat base.css) forces these with !important as a 380ms snap, so match it. */
+  .elementor-440 .animated.fadeInLeft,
+  .elementor-440 .animated.fadeInRight,
+  .elementor-440 .animated.zoomIn {
+    animation-duration: .9s !important;
+    animation-timing-function: cubic-bezier(.2, .7, .2, 1) !important;
+  }
+  .elementor-440 .animated.fadeInLeft  { animation-name: contact-in-left !important; }
+  .elementor-440 .animated.fadeInRight { animation-name: contact-in-right !important; }
+  .elementor-440 .animated.zoomIn      { animation-name: contact-zoom-in !important; }
+}
+
+@keyframes contact-in-left  { from { opacity: 0; transform: translate3d(-40px, 0, 0); } to { opacity: 1; transform: none; } }
+@keyframes contact-in-right { from { opacity: 0; transform: translate3d(40px, 0, 0); }  to { opacity: 1; transform: none; } }
+@keyframes contact-zoom-in  { from { opacity: 0; transform: scale(.9); }                to { opacity: 1; transform: none; } }

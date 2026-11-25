@@ -1,0 +1,88 @@
+/* Home page: navbar "Get in Touch" button + hero banner rework (single photo
+   instead of a bare text column) to match a reference design supplied for the
+   home page only. Scoped to the home page's header/hero markup. */
+
+.ameinar-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border-radius: 999px;
+  font-family: Poppins, sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: transform .25s ease, box-shadow .25s ease, background-color .25s ease, color .25s ease;
+}
+.ameinar-cta-btn svg { width: 14px; height: 14px; flex: none; }
+.ameinar-cta-btn--filled {
+  background: #0b4a8c;
+  color: #fff;
+}
+.ameinar-cta-btn--filled:hover { background: #0f5aa8; transform: translateY(-2px); box-shadow: 0 10px 24px rgba(11, 74, 140, .3); }
+.ameinar-cta-btn--outline {
+  background: transparent;
+  color: #0b4a8c;
+  border: 1.5px solid #0b4a8c;
+}
+.ameinar-cta-btn--outline:hover { background: #0b4a8c; border-color: #0b4a8c; color: #fff; transform: translateY(-2px); }
+
+/* Navbar button */
+#header .ameinar-nav-cta {
+  margin-left: 18px;
+  padding: 11px 20px;
+  font-size: 13px;
+}
+@media (max-width: 1300px) {
+  #header .elementor-element-6c3e833 { display: flex; align-items: center; justify-content: flex-end; }
+}
+@media (max-width: 1150px) {
+  #header .ameinar-nav-cta { display: none; }
+}
+
+/* Hero rework: heading + paragraph + CTAs stack in the left column; the
+   right column (previously just the paragraph) becomes a photo.
+   The theme's widget-wrap is itself a flex row (for its column-alignment
+   options), which would otherwise lay siblings out side by side instead of
+   stacking them - force column stacking now that this column holds three
+   widgets instead of one. */
+.elementor-2550 .elementor-element-b819f81 > .elementor-widget-wrap {
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-items: flex-start;
+}
+.elementor-2550 .ameinar-hero-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 24px;
+}
+.elementor-2550 .ameinar-heading-accent {
+  color: #0b4a8c;
+}
+.elementor-2550 .elementor-element-43fea66 {
+  display: flex;
+  align-items: stretch;
+}
+/* Diagonal-cut photo, matching the reference's angled hero split instead of a
+   rounded card. */
+.elementor-2550 .ameinar-hero-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+  isolation: isolate;
+  clip-path: polygon(6% 0, 100% 0, 100% 100%, 0 100%);
+}
+.elementor-2550 .ameinar-hero-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+@media (max-width: 767px) {
+  .elementor-2550 .ameinar-hero-media { aspect-ratio: 4 / 3; margin-top: 28px; clip-path: none; }
+  .elementor-2550 .ameinar-hero-ctas { margin-top: 18px; }
+}

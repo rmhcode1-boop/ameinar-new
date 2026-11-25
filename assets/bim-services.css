@@ -130,3 +130,155 @@
 @media (max-width: 767px) { .ab-pair { grid-template-columns: 1fr; } .ab-pair .ab-photo img { aspect-ratio: 4 / 3; } .ab-coord-split .ab-photo { position: static; } }
 .ab-pair { grid-template-columns: 1fr; }
 .ab-pair .ab-photo img { aspect-ratio: 16 / 9; }
+
+/* ===== Layout fixes (all services pages) ===== */
+
+/* 1. Orange buttons stay orange on hover / focus */
+.bs-page .bim-btn:not(.bs-btn-outline):hover,
+.bs-page .bim-btn:not(.bs-btn-outline):focus-visible,
+.bs-page .bim-btn:not(.bs-btn-outline):active { background: var(--bim-orange); color: #fff !important; box-shadow: 0 8px 20px rgba(248, 149, 91, .35); }
+
+/* 2. Paragraph-only sections shown as numbered points */
+.bs-points { list-style: none; margin: 0 !important; padding: 0; counter-reset: pt; }
+.bs-points li { counter-increment: pt; position: relative; padding: 4px 0 0 54px; margin-bottom: 18px; font-size: clamp(15px, 1.2vw, 17px); line-height: 1.8; min-height: 38px; }
+.bs-points li::before { content: counter(pt); position: absolute; left: 0; top: 0; width: 38px; height: 38px; display: grid; place-items: center; border-radius: 50%; background: var(--bim-orange); color: #fff; font-weight: 600; font-size: 16px; }
+.bs-points li a { color: var(--bim-coral); font-weight: 600; text-decoration: none; }
+
+/* 3. Section headings on one line (wide enough, slightly smaller) */
+.bs-page .bim-head { max-width: min(1240px, 100%); }
+.bs-page .bim-title { font-size: clamp(24px, 2.7vw, 36px); text-wrap: balance; }
+.bs-page .bs-hero .bim-title, .bs-page .bs-hero .bs-h1 { font-size: clamp(28px, 3.2vw, 42px); }
+.bs-page .bs-narrow { max-width: 1320px; }
+.bs-page .bs-narrow > :not(.bim-head) { max-width: 920px; margin-left: auto; margin-right: auto; }
+.bs-page .bs-narrow > .bs-flow, .bs-page .bs-narrow > .ab-process, .bs-page .bs-narrow > .bs-table-wrap { max-width: 1000px; }
+
+/* 5. Space between a heading and the line under it */
+.bs-page .bim-head .bim-title + .bim-lead { margin-top: 22px; }
+.bs-page .bim-head .bim-eyebrow + .bim-title { margin-top: 4px; }
+.bs-page .bim-head { margin-bottom: clamp(36px, 4.5vw, 56px); }
+
+/* 4. Card grids: incomplete last row is centred */
+.bs-page .bs-tiles { display: flex; flex-wrap: wrap; justify-content: center; --g: clamp(16px, 2vw, 26px); gap: var(--g); }
+.bs-page .bs-tiles > * { flex: 0 0 calc((100% - 2 * var(--g)) / 3); max-width: calc((100% - 2 * var(--g)) / 3); }
+.bs-page .bs-tiles.ab-four > *, .bs-page .bs-tiles.bs-tiles-4 > * { flex-basis: calc((100% - 3 * var(--g)) / 4); max-width: calc((100% - 3 * var(--g)) / 4); }
+.bs-page .bs-tiles.ab-five > * { flex-basis: calc((100% - 4 * var(--g)) / 5); max-width: calc((100% - 4 * var(--g)) / 5); }
+.bs-page .bs-tiles.ab-one-col > * { flex-basis: 100%; max-width: 100%; }
+@media (max-width: 1100px) {
+  .bs-page .bs-tiles.ab-five > * { flex-basis: calc((100% - 2 * var(--g)) / 3); max-width: calc((100% - 2 * var(--g)) / 3); }
+  .bs-page .bs-tiles.ab-four > *, .bs-page .bs-tiles.bs-tiles-4 > * { flex-basis: calc((100% - var(--g)) / 2); max-width: calc((100% - var(--g)) / 2); }
+}
+@media (max-width: 1024px) { .bs-page .bs-tiles:not(.ab-one-col) > * { flex-basis: calc((100% - var(--g)) / 2); max-width: calc((100% - var(--g)) / 2); } }
+@media (max-width: 767px) { .bs-page .bs-tiles > * { flex-basis: 100% !important; max-width: 100% !important; } }
+
+/* 6. Numbered steps: centred last box, same size as the others */
+.bs-page .bs-steps { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px 32px; max-width: 1100px; }
+.bs-page .bs-steps li, .bs-page .bs-steps li:last-child { grid-column: auto; flex: 0 0 calc(50% - 16px); max-width: calc(50% - 16px); }
+@media (max-width: 767px) { .bs-page .bs-steps li, .bs-page .bs-steps li:last-child { flex-basis: 100%; max-width: 100%; } }
+.bs-page .bs-narrow > .bs-center { margin: 32px auto 0 !important; }
+.bs-page .bs-narrow > .bs-flow { margin: 32px auto !important; }
+.bs-page .bs-narrow > .bs-coord { margin: 32px auto; }
+
+/* ===== Round 2 fixes ===== */
+/* numbering runs across a whole section; smaller circles */
+.bs-page .bim-section { counter-reset: pt; }
+.bs-points { counter-reset: none; max-width: 920px; }
+.bs-page .bs-points { margin: 0 auto !important; }
+.bs-points li { padding: 0 0 0 44px; margin-bottom: 16px; min-height: 30px; line-height: 1.8; }
+.bs-points li::before { width: 30px; height: 30px; font-size: 14px; top: 0; }
+.bs-points li.bs-leadin { counter-increment: none; padding-left: 0; min-height: 0; }
+.bs-points li.bs-leadin::before { display: none; }
+
+/* heading-to-content gap */
+.bs-page .bim-head { margin-bottom: clamp(24px, 3vw, 34px); }
+.bs-page .bim-head .bim-title + .bim-lead { margin-top: 18px; }
+
+/* flow chips: same size, tidy rows */
+.bs-page .bs-flow { align-items: stretch; }
+.bs-page .bs-flow li { display: flex; align-items: center; justify-content: center; min-width: 190px; min-height: 62px; padding: 12px 22px; box-sizing: border-box; }
+
+/* numbered steps: every box same size, odd last box centred */
+.bs-page .bs-steps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 1fr; gap: 20px 32px; max-width: 1100px; }
+.bs-page .bs-steps li, .bs-page .bs-steps li:last-child { grid-column: auto; flex: none; max-width: none; align-items: flex-start; }
+.bs-page .bs-steps li:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc((100% - 32px) / 2); }
+@media (max-width: 767px) {
+  .bs-page .bs-steps { grid-template-columns: 1fr; grid-auto-rows: auto; }
+  .bs-page .bs-steps li:last-child:nth-child(odd) { width: 100%; }
+}
+
+/* ===== Round 3: numbered lists ===== */
+.bs-points.bs-from-list { counter-reset: ck; }
+.bs-points.bs-from-list li { counter-increment: ck; break-inside: avoid; }
+.bs-points.bs-from-list li::before { content: counter(ck); }
+.bs-points.bs-points-2 { column-count: 2; column-gap: 56px; }
+.bs-page .bs-points.bs-from-list { margin-bottom: 28px !important; }
+@media (max-width: 767px) { .bs-points.bs-points-2 { column-count: 1; } }
+
+/* chip rows centred under the heading */
+.bs-page .ab-chips { max-width: 1100px !important; width: 100%; margin: 28px auto !important; justify-content: center; }
+
+/* ===== Round 4 ===== */
+/* 1. photos fill their frame completely */
+.bs-page .ab-photo img, .bs-page .bs-hero .ab-photo img { width: 100%; height: auto; aspect-ratio: auto; object-fit: cover; max-height: 600px; background: none; display: block; }
+.bs-page .ab-pair .ab-photo img { aspect-ratio: 16 / 9; max-height: none; }
+.bs-page .ab-coord-split .ab-photo img { aspect-ratio: 4 / 3; max-height: none; }
+.bs-page .bim-split-media img { object-fit: cover; }
+
+/* 2. text blocks under a card row line up in the centred column */
+.bs-page .bim-wrap:not(.bs-narrow) > .bs-prose { max-width: 920px; margin-left: auto; margin-right: auto; }
+
+/* 3. space between a card row and the text below it */
+.bs-page .bs-tiles + *:not(.bs-tiles) { margin-top: clamp(28px, 3vw, 40px) !important; }
+
+/* ===== Round 5 ===== */
+/* image column stretches to the full height of the text beside it */
+.bs-page .ab-coord-split { align-items: stretch; }
+.bs-page .ab-coord-split .ab-photo { position: static; display: flex; height: 100%; margin: 0; }
+.bs-page .ab-coord-split .ab-photo img { height: 100%; min-height: 320px; aspect-ratio: auto; max-height: none; object-fit: cover; }
+@media (max-width: 767px) { .bs-page .ab-coord-split .ab-photo { height: auto; } .bs-page .ab-coord-split .ab-photo img { height: auto; aspect-ratio: 4 / 3; } }
+
+/* compact two-column card grid (Structural BIM "beam" section) */
+.bs-page .bs-tiles.ab-grid-2 > * { flex-basis: calc((100% - var(--g)) / 2); max-width: calc((100% - var(--g)) / 2); padding: 18px 20px; }
+.bs-page .bs-tiles.ab-grid-2 h3 { font-size: 16px; margin-bottom: 6px; padding-left: 14px; border-left: 3px solid var(--bim-orange); line-height: 1.3; }
+.bs-page .bs-tiles.ab-grid-2 p { font-size: 14px; line-height: 1.55; }
+@media (max-width: 767px) { .bs-page .bs-tiles.ab-grid-2 > * { flex-basis: 100% !important; max-width: 100% !important; } }
+
+/* gap between any box group and the text that follows it */
+.bs-page .bs-steps + *, .bs-page .ab-process + *:not(.bs-steps), .bs-page .bs-coord + *, .bs-page .bs-table-wrap + *, .bs-page .bs-faq + * { margin-top: clamp(28px, 3vw, 40px) !important; }
+.bs-page .bs-steps + .bs-center, .bs-page .bs-tiles + .bs-center { margin-top: clamp(28px, 3vw, 40px) !important; }
+.bs-page .bs-prose + .bs-steps, .bs-page .bs-prose + .bs-tiles, .bs-page .bs-prose + .ab-process { margin-top: 24px !important; }
+.ab-stages figure:first-child img { object-fit: cover; padding: 0; }
+
+/* tick lists share the same centred column as the numbered text */
+.bs-page .bim-wrap > .bs-checks, .bs-page .bs-narrow > .bs-checks { max-width: 920px; margin-left: auto !important; margin-right: auto !important; }
+
+/* two-column numbered lists read across: 1 | 2, 3 | 4 ... and each pair shares one line */
+.bs-points.bs-points-2 { column-count: auto; columns: auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 56px; row-gap: 0; align-items: start; }
+.bs-points.bs-points-2 li { margin-bottom: 18px; }
+@media (max-width: 767px) { .bs-points.bs-points-2 { grid-template-columns: 1fr; } }
+
+/* an odd last point sits in the middle, between the left and right columns */
+.bs-points.bs-points-2 > li:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc((100% - 56px) / 2); }
+@media (max-width: 767px) { .bs-points.bs-points-2 > li:last-child:nth-child(odd) { width: 100%; } }
+
+/* photo captions: plain label, no number badge */
+.bs-page figcaption span { display: none !important; }
+
+/* round 6: odd last point stays on the left under the previous left point; wider columns so labels fit on one line */
+.bs-points.bs-points-2 > li:last-child:nth-child(odd) { grid-column: auto; justify-self: stretch; width: auto; }
+.bs-page .bs-points.bs-points-2 { max-width: 1120px; column-gap: 40px; }
+.bs-points.bs-points-2 li { font-size: clamp(15px, 1.15vw, 17px); margin-bottom: 14px; }
+
+/* less empty space between the banner and the first section of every page */
+.bs-page .bs-hero { padding-top: clamp(24px, 3vw, 44px); }
+#main .bs-page { margin-top: 0; }
+
+/* the theme leaves 100px under the banner; keep a smaller gap on the services pages */
+.header-wrapper:has(+ #main .bs-page), .header-wrapper:has(+ #main .bim-page) { margin-bottom: 0 !important; }
+.bs-page .bs-hero { padding-top: clamp(32px, 4vw, 56px); }
+
+/* round 7: tighter space under the banner */
+.bs-page .bs-hero { padding-top: clamp(12px, 1.6vw, 24px) !important; }
+.header-wrapper:has(+ #main .bim-page) { margin-bottom: 0 !important; }
+.bs-page .bs-hero .bim-eyebrow { margin-top: 0; }
+#header-wrapper:has(+ #main .bim-page), #header-wrapper:has(+ #main .bs-page) { margin-bottom: 0 !important; }
+.bs-page .bs-hero { padding-top: clamp(28px, 3vw, 48px) !important; }

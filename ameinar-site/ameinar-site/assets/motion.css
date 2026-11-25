@@ -1,0 +1,39 @@
+/* Shared scroll-reveal motion for the custom service pages and the About Us
+   certificate section. assets/reveal.js marks elements with data-reveal and adds
+   .is-in as they enter the viewport. Hidden states apply only while html.reveal-anim
+   is set (added inline before the content; removed under reduced motion, or after
+   3s if reveal.js never loads), so content can never stay hidden. */
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+
+/* Text, headings and cards: fade + short rise. */
+.reveal-anim [data-reveal="up"] {
+  opacity: 0;
+  transform: translate3d(0, 28px, 0);
+  transition: opacity .8s cubic-bezier(.2, .7, .2, 1), transform .8s cubic-bezier(.2, .7, .2, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+.reveal-anim [data-reveal="up"].is-in { opacity: 1; transform: none; }
+
+/* Photos: wipe up from the bottom while the image settles from a slight zoom. */
+.reveal-anim [data-reveal="img"] {
+  clip-path: inset(100% 0 0 0 round var(--reveal-radius, 16px));
+  transition: clip-path 1s cubic-bezier(.65, 0, .25, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+.reveal-anim [data-reveal="img"] img {
+  transform: scale(1.12);
+  transition: transform 1.2s cubic-bezier(.2, .7, .2, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+.reveal-anim [data-reveal="img"].is-in { clip-path: inset(0 0 0 0 round var(--reveal-radius, 16px)); }
+.reveal-anim [data-reveal="img"].is-in img { transform: scale(1); }
+.reveal-anim [data-reveal="img"].is-done { clip-path: none; }
+.reveal-anim [data-reveal="img"].is-done img { transition-delay: 0ms; }
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-anim [data-reveal] { opacity: 1 !important; transform: none !important; clip-path: none !important; }
+  .reveal-anim [data-reveal] img { transform: none !important; }
+}
