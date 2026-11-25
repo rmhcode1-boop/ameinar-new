@@ -67,3 +67,42 @@ cad-modeling-blueprint.jpg - "renovations underway for USAG Humphreys Command Gr
 cad-data-blueprint.jpg - "2024-05 Samal Bridge Construction 006" (Public domain) [real photo replacing the earlier drawing]
 cad-standards-blueprint.jpg - "Southwest Coastal Industry Day 2025, New Orleans District, U.S. Army Corps of Engineers" (Public domain) [real photo replacing the earlier drawing]
 doc-elevation-drawing.jpg - "Evening sun is shining at the brick facades of office building on the university campus Roeterseiland" Amsterdam (CC0) [real photo replacing the earlier drawing]
+
+sbim-structural-model.svg - original illustration generated for the Structural BIM hero (no third-party source).
+
+sbim-banner.jpg - "Steel frame structure.jpg" (CC0), cropped for the Structural BIM bannermep-banner.jpg - "Boiler room in a high school.jpg" (CC0), cropped for the MEP & Services banner
+
+mep-banner.jpg - "Wire cable tray02.jpg" (Public domain), cropped for the MEP & Services bannerabim-3d-banner.svg - original illustration generated for the Architectural 3D Modeling banner (no third-party source).
+abim-docs-banner.jpg - banner image supplied by the site owner (replaces the earlier generated abim-docs-banner.svg).
+abim-vis-banner.svg - original illustration generated for the Visualization & Rendering banner (no third-party source).
+
+
+s3d-banner.jpg - structural 3D model render supplied by the site owner, cropped for the Structural 3D Modeling banner
+sbim-boq-banner.svg - original illustration generated for the Structural Drawings & BOQs banner (no third-party source).
+cs-banner.jpg - steel-frame structure render supplied by the site owner, cropped for the Concrete & Steel Structures banner
+tekla-banner.jpg - steel joint photo render supplied by the site owner, cropped for the Tekla Steel Detailing banner
+mep-electrical-banner.jpg - banner image supplied by the site owner (replaces the earlier generated mep-electrical-banner.svg).
+hvac-banner.svg - original illustration generated for the Mechanical (HVAC) Modeling banner (no third-party source).
+a3d-banner.jpg - 3D building render supplied by the site owner, cropped for the Architectural 3D Modeling banner
+
+ie-banner.jpg - modern house render supplied by the site owner, cropped for the Interior & Exterior Modeling banneravis-banner.jpg - sketch-to-render building image supplied by the site owner, cropped for the Visualization & Rendering banner
+acoord-banner.jpg - BIM design-coordination render supplied by the site owner, cropped for the Design Coordination banner
+bim-team-banner.jpg - construction-site team render supplied by the site owner, cropped for the BIM Engineering Services banner
+mep-hvac-banner.jpg - banner image supplied by the site owner (HVAC page; replaces hvac-banner.svg).
+pfp-banner.jpg - fire-pump-room render supplied by the site owner, cropped for the Plumbing & Fire Fighting Modeling banner
+mep-clash-banner.jpg - banner image supplied by the site owner (Coordination & Clash Detection page).
+msd-banner.jpg - shop-drawing banner image supplied by the site owner for the MEP Shop Drawings banner
+sdb-banner.jpg - structural drawing sketch render supplied by the site owner, cropped for the Structural Drawings & BOQs banner
+cad2d3d-banner.jpg - 2D plan to 3D model render supplied by the site owner, cropped for the 2D/3D CAD Conversion banner
+scan3d-banner.jpg - 3D laser scanning render supplied by the site owner, cropped for the 3D Laser Scanning banner
+pcp-banner.jpg - point-cloud render supplied by the site owner, cropped for the Point Cloud Processing banner
+asbuilt-banner.jpg - building model on drawings render supplied by the site owner, cropped for the Accurate As-Built Models banner
+existing-banner.jpg - checklist documentation render supplied by the site owner, cropped for the Existing Condition Documentation banner
+mdoc-banner.jpg - BIM modeling office render supplied by the site owner, cropped for the BIM Modeling & Documentation banner
+enrich-ai-banner.jpg - BIM data workstation render supplied by the site owner, cropped for the BIM Data Enrichment banner
+lod100-banner.svg - original illustration generated for the LOD 100 Conceptual banner (no third-party source).
+lod200-banner.svg - original illustration generated for the LOD 200 - Schematic banner (no third-party source).
+lod350-banner.svg - original illustration generated for the LOD 350 - Construction banner (no third-party source).
+lod300-banner.svg - original illustration generated for the LOD 300 Detailed banner (no third-party source).
+lod500-banner.svg - original illustration generated for the LOD 500 - As-Built banner (no third-party source).
+lod400-banner.svg - original illustration generated for the LOD 400 Fabrication banner (no third-party source).

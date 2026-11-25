@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 420" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#06162e"/><stop offset=".55" stop-color="#12306a"/><stop offset=".85" stop-color="#2d5ea8"/><stop offset="1" stop-color="#5aa0e0"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#8fd0ff" stop-opacity=".5"/><stop offset="1" stop-color="#8fd0ff" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#8fd0ff" stroke-opacity=".08"/></pattern>
+<linearGradient id="steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#bfe3ff"/><stop offset=".5" stop-color="#4f8fd0"/><stop offset="1" stop-color="#2b5ea6"/></linearGradient>
+</defs>
+<rect width="1920" height="420" fill="url(#sky)"/><rect width="1920" height="420" fill="url(#grid)"/>
+<circle cx="960" cy="430" r="300" fill="url(#glow)"/>
+<rect x="60" y="30" width="560" height="360" rx="14" fill="#06162e" fill-opacity=".28" stroke="#e6f3ff" stroke-opacity=".5" stroke-width="1.5"/>
+<text x="84" y="62" fill="#e6f3ff" fill-opacity=".8" font-family="Poppins,Arial,sans-serif" font-size="13" letter-spacing="3">FABRICATION</text><text x="208" y="62" fill="#ffd166" fill-opacity=".9" font-family="Poppins,Arial,sans-serif" font-size="11" letter-spacing="2">· BOLTED SPLICE</text>
+<rect x="90" y="130" width="200" height="12" fill="url(#steel)" stroke="#e6f3ff"/><rect x="90" y="142" width="200" height="90" fill="#2b5ea6" fill-opacity=".85" stroke="#e6f3ff" stroke-opacity=".7"/><rect x="90" y="232" width="200" height="12" fill="url(#steel)" stroke="#e6f3ff"/>
+<rect x="390" y="130" width="200" height="12" fill="url(#steel)" stroke="#e6f3ff"/><rect x="390" y="142" width="200" height="90" fill="#2b5ea6" fill-opacity=".85" stroke="#e6f3ff" stroke-opacity=".7"/><rect x="390" y="232" width="200" height="12" fill="url(#steel)" stroke="#e6f3ff"/>
+<rect x="250" y="146" width="140" height="82" fill="#9aa6b6" stroke="#e6f3ff" stroke-width="1.6"/><rect x="250" y="120" width="140" height="10" fill="#9aa6b6" stroke="#e6f3ff"/><rect x="250" y="244" width="140" height="10" fill="#9aa6b6" stroke="#e6f3ff"/>
+<circle cx="266" cy="160" r="5" fill="#ffd166" stroke="#fff" stroke-width=".8"/><path d="M258 160H274M266 152V168" stroke="#06162e" stroke-width=".8"/>
+<circle cx="266" cy="187" r="5" fill="#ffd166" stroke="#fff" stroke-width=".8"/><path d="M258 187H274M266 179V195" stroke="#06162e" stroke-width=".8"/>
+<circle cx="266" cy="214" r="5" fill="#ffd166" stroke="#fff" stroke-width=".8"/><path d="M258 214H274M266 206V222" stroke="#06162e" stroke-width=".8"/>
+<circle cx="290" cy="160" r="5" fill="#ffd166" stroke="#fff" stroke-width=".8"/><path d="M282 160H298M290 152V168" stroke="#06162e" stroke-width=".8"/>
+<circle cx="290" cy="187" r="5" fill="#ffd166" stroke="#fff" stroke-width=".8"/><path d="M282 187H298M290 179V195" stroke="#06162e" stroke-width=".8"/>
+<circle cx="290" cy="214" r="5" fill="#ffd166" stroke="#fff" stroke-width=".8"/><path d="M282 214H298M290 206V222" stroke="#06162e" stroke-width=".8"/>
+<circle cx="314" cy="160" r="5" fill="#ffd166" stroke="#fff" stroke-width=".8"/><path d="M306 160H322M314 152V168" stroke="#06162e" stroke-width=".8"/>
+<circle cx="314" cy="187" r="5" fill="#ffd166" stroke="#fff" stroke-width=".8"/><path d="M306 187H322M314 179V195" stroke="#06162e" stroke-width=".8"/>
+<circle cx="314" cy="214" r="5" fill="#ffd166" stroke="#fff" stroke-width=".8"/><path d="M306 214H322M314 206V222" stroke="#06162e" stroke-width=".8"/>
+<circle cx="338" cy="160" r="5" fill="#ffd166" stroke="#fff" stroke-width=".8"/><path d="M330 160H346M338 152V168" stroke="#06162e" stroke-width=".8"/>
+<circle cx="338" cy="187" r="5" fill="#ffd166" stroke="#fff" stroke-width=".8"/><path d="M330 187H346M338 179V195" stroke="#06162e" stroke-width=".8"/>
+<circle cx="338" cy="214" r="5" fill="#ffd166" stroke="#fff" stroke-width=".8"/><path d="M330 214H346M338 206V222" stroke="#06162e" stroke-width=".8"/>
+<circle cx="362" cy="160" r="5" fill="#ffd166" stroke="#fff" stroke-width=".8"/><path d="M354 160H370M362 152V168" stroke="#06162e" stroke-width=".8"/>
+<circle cx="362" cy="187" r="5" fill="#ffd166" stroke="#fff" stroke-width=".8"/><path d="M354 187H370M362 179V195" stroke="#06162e" stroke-width=".8"/>
+<circle cx="362" cy="214" r="5" fill="#ffd166" stroke="#fff" stroke-width=".8"/><path d="M354 214H370M362 206V222" stroke="#06162e" stroke-width=".8"/>
+<path d="M250 128l6-6 6 6 6-6 6 6 6-6 6 6 6-6 6 6 6-6 6 6 6-6 6 6 6-6 6 6 6-6 6 6" stroke="#ff7a59" stroke-width="2" fill="none"/>
+<path d="M314 187L150 300" stroke="#ffd166" stroke-width="1.2"/><circle cx="314" cy="187" r="2.6" fill="#ffd166"/><rect x="148" y="286" width="135.8" height="18" rx="4" fill="#06162e" fill-opacity=".85" stroke="#ffd166"/><text x="153" y="299" fill="#ffd166" font-family="Poppins,Arial,sans-serif" font-size="10.5" font-weight="600" letter-spacing="1">SP1 · PL 12 × 380</text>
+<path d="M338 160L400 100" stroke="#ffd166" stroke-width="1.2"/><circle cx="338" cy="160" r="2.6" fill="#ffd166"/><rect x="398" y="86" width="128.4" height="18" rx="4" fill="#06162e" fill-opacity=".85" stroke="#ffd166"/><text x="403" y="99" fill="#ffd166" font-family="Poppins,Arial,sans-serif" font-size="10.5" font-weight="600" letter-spacing="1">BOLT M20 8.8 ×15</text>
+<path d="M300 126L110 100" stroke="#ffd166" stroke-width="1.2"/><circle cx="300" cy="126" r="2.6" fill="#ffd166"/><rect x="108" y="86" width="106.2" height="18" rx="4" fill="#06162e" fill-opacity=".85" stroke="#ffd166"/><text x="113" y="99" fill="#ffd166" font-family="Poppins,Arial,sans-serif" font-size="10.5" font-weight="600" letter-spacing="1">WELD 6 FILLET</text>
+<path d="M500 200L440 300" stroke="#ffd166" stroke-width="1.2"/><circle cx="500" cy="200" r="2.6" fill="#ffd166"/><rect x="438" y="286" width="98.80000000000001" height="18" rx="4" fill="#06162e" fill-opacity=".85" stroke="#ffd166"/><text x="443" y="299" fill="#ffd166" font-family="Poppins,Arial,sans-serif" font-size="10.5" font-weight="600" letter-spacing="1">IPE 400 · B7</text>
+<path d="M250 276H390M250 270v12M390 270v12" stroke="#ffd166" stroke-opacity=".85" fill="none"/><text x="320" y="270" text-anchor="middle" fill="#ffd166" font-family="Poppins,Arial,sans-serif" font-size="10">140</text>
+<text x="84" y="380" fill="#ffd166" fill-opacity=".9" font-family="Poppins,Arial,sans-serif" font-size="11" letter-spacing="2">LOD 400 · FABRICATION + ASSEMBLY</text>
+<g font-family="Poppins,Arial,sans-serif" letter-spacing="3" font-size="11" fill="#e6f3ff" fill-opacity=".65"><text x="722" y="62">CUT</text><text x="766" y="62" fill="#ffd166">→</text><text x="792" y="62">DRILL</text><text x="852" y="62" fill="#ffd166">→</text><text x="878" y="62">WELD</text><text x="934" y="62" fill="#ffd166">→</text><text x="960" y="62">ASSEMBLE</text></g>
+<text x="740" y="372" font-family="Poppins,Arial,sans-serif" font-size="10" letter-spacing="3" fill="#e6f3ff" fill-opacity=".6">FABRICATION READY 100%</text><rect x="740" y="380" width="240" height="6" rx="3" fill="#e6f3ff" fill-opacity=".2"/><rect x="740" y="380" width="240" height="6" rx="3" fill="#4fbf8a"/><text x="990" y="387" font-family="Poppins,Arial,sans-serif" font-size="10" fill="#e6f3ff" fill-opacity=".6">LOD 400</text>
+<rect x="1300" y="30" width="560" height="360" rx="14" fill="#06162e" fill-opacity=".18" stroke="#e6f3ff" stroke-opacity=".3" stroke-width="1.5"/>
+<text x="1324" y="62" fill="#e6f3ff" fill-opacity=".8" font-family="Poppins,Arial,sans-serif" font-size="13" letter-spacing="3">CUTTING LIST</text><text x="1448" y="62" fill="#ffd166" fill-opacity=".9" font-family="Poppins,Arial,sans-serif" font-size="11" letter-spacing="2">· NC / DSTV</text>
+<rect x="1324" y="84" width="512" height="190" fill="none" stroke="#e6f3ff" stroke-opacity=".7"/>
+<path d="M1324 108H1836" stroke="#e6f3ff" stroke-opacity=".3"/>
+<text x="1334" y="100" fill="#e6f3ff" fill-opacity="0.7" font-family="Poppins,Arial,sans-serif" font-size="10" letter-spacing="1">MARK</text>
+<text x="1420" y="100" fill="#e6f3ff" fill-opacity="0.7" font-family="Poppins,Arial,sans-serif" font-size="10" letter-spacing="1">PROFILE</text>
+<text x="1530" y="100" fill="#e6f3ff" fill-opacity="0.7" font-family="Poppins,Arial,sans-serif" font-size="10" letter-spacing="1">LEN mm</text>
+<text x="1620" y="100" fill="#e6f3ff" fill-opacity="0.7" font-family="Poppins,Arial,sans-serif" font-size="10" letter-spacing="1">QTY</text>
+<text x="1700" y="100" fill="#e6f3ff" fill-opacity="0.7" font-family="Poppins,Arial,sans-serif" font-size="10" letter-spacing="1">KG</text>
+<path d="M1324 138H1836" stroke="#e6f3ff" stroke-opacity=".3"/>
+<text x="1334" y="130" fill="#ffd166" fill-opacity="0.9" font-family="Poppins,Arial,sans-serif" font-size="10" letter-spacing="1">B7</text>
+<text x="1420" y="130" fill="#ffd166" fill-opacity="0.9" font-family="Poppins,Arial,sans-serif" font-size="10" letter-spacing="1">IPE 400</text>
+<text x="1530" y="130" fill="#ffd166" fill-opacity="0.9" font-family="Poppins,Arial,sans-serif" font-size="10" letter-spacing="1">5 980</text>
+<text x="1620" y="130" fill="#ffd166" fill-opacity="0.9" font-family="Poppins,Arial,sans-serif" font-size="10" letter-spacing="1">4</text>
+<text x="1700" y="130" fill="#ffd166" fill-opacity="0.9" font-family="Poppins,Arial,sans-serif" font-size="10" letter-spacing="1">1 590</text>
+<path d="M1324 168H1836" stroke="#e6f3ff" stroke-opacity=".3"/>
+<text x="1334" y="160" fill="#ffd166" fill-opacity="0.9" font-family="Poppins,Arial,sans-serif" font-size="10" letter-spacing="1">SP1</text>
+<text x="1420" y="160" fill="#ffd166" fill-opacity="0.9" font-family="Poppins,Arial,sans-serif" font-size="10" letter-spacing="1">PL 12×380</text>
+<text x="1530" y="160" fill="#ffd166" fill-opacity="0.9" font-family="Poppins,Arial,sans-serif" font-size="10" letter-spacing="1">560</text>
+<text x="1620" y="160" fill="#ffd166" fill-opacity="0.9" font-family="Poppins,Arial,sans-serif" font-size="10" letter-spacing="1">8</text>
+<text x="1700" y="160" fill="#ffd166" fill-opacity="0.9" font-family="Poppins,Arial,sans-serif" font-size="10" letter-spacing="1">160</text>
+<path d="M1324 198H1836" stroke="#e6f3ff" stroke-opacity=".3"/>
+<text x="1334" y="190" fill="#ffd166" fill-opacity="0.9" font-family="Poppins,Arial,sans-serif" font-size="10" letter-spacing="1">C3</text>
+<text x="1420" y="190" fill="#ffd166" fill-opacity="0.9" font-family="Poppins,Arial,sans-serif" font-size="10" letter-spacing="1">HEB 300</text>
+<text x="1530" y="190" fill="#ffd166" fill-opacity="0.9" font-family="Poppins,Arial,sans-serif" font-size="10" letter-spacing="1">3 620</text>
+<text x="1620" y="190" fill="#ffd166" fill-opacity="0.9" font-family="Poppins,Arial,sans-serif" font-size="10" letter-spacing="1">2</text>
+<text x="1700" y="190" fill="#ffd166" fill-opacity="0.9" font-family="Poppins,Arial,sans-serif" font-size="10" letter-spacing="1">950</text>
+<path d="M1324 228H1836" stroke="#e6f3ff" stroke-opacity=".3"/>
+<text x="1334" y="220" fill="#ffd166" fill-opacity="0.9" font-family="Poppins,Arial,sans-serif" font-size="10" letter-spacing="1">ST2</text>
+<text x="1420" y="220" fill="#ffd166" fill-opacity="0.9" font-family="Poppins,Arial,sans-serif" font-size="10" letter-spacing="1">PL 10×120</text>
+<text x="1530" y="220" fill="#ffd166" fill-opacity="0.9" font-family="Poppins,Arial,sans-serif" font-size="10" letter-spacing="1">290</text>
+<text x="1620" y="220" fill="#ffd166" fill-opacity="0.9" font-family="Poppins,Arial,sans-serif" font-size="10" letter-spacing="1">16</text>
+<text x="1700" y="220" fill="#ffd166" fill-opacity="0.9" font-family="Poppins,Arial,sans-serif" font-size="10" letter-spacing="1">60</text>
+<path d="M1324 258H1836" stroke="#e6f3ff" stroke-opacity=".3"/>
+<text x="1334" y="250" fill="#ffd166" fill-opacity="0.9" font-family="Poppins,Arial,sans-serif" font-size="10" letter-spacing="1">BT</text>
+<text x="1420" y="250" fill="#ffd166" fill-opacity="0.9" font-family="Poppins,Arial,sans-serif" font-size="10" letter-spacing="1">M20 8.8</text>
+<text x="1530" y="250" fill="#ffd166" fill-opacity="0.9" font-family="Poppins,Arial,sans-serif" font-size="10" letter-spacing="1">-</text>
+<text x="1620" y="250" fill="#ffd166" fill-opacity="0.9" font-family="Poppins,Arial,sans-serif" font-size="10" letter-spacing="1">120</text>
+<text x="1700" y="250" fill="#ffd166" fill-opacity="0.9" font-family="Poppins,Arial,sans-serif" font-size="10" letter-spacing="1">-</text>
+<rect x="1324" y="292" width="250" height="70" fill="none" stroke="#e6f3ff" stroke-opacity=".7"/><g fill="#e6f3ff" fill-opacity=".8" font-family="Poppins,Arial,sans-serif" font-size="9" letter-spacing="1"><text x="1334" y="312">DRG No. FAB-021</text><text x="1334" y="332">ASSEMBLY B7 · REV D</text><text x="1334" y="352">SCALE 1:10 · A1</text></g>
+<circle cx="1640" cy="327" r="26" fill="none" stroke="#4fbf8a" stroke-width="2.5"/><path d="M1628 327l8 9 16-18" stroke="#4fbf8a" stroke-width="3" fill="none"/><text x="1682" y="324" fill="#e6f3ff" fill-opacity=".8" font-family="Poppins,Arial,sans-serif" font-size="10" letter-spacing="1">ISSUED FOR</text><text x="1682" y="340" fill="#ffd166" font-family="Poppins,Arial,sans-serif" font-size="10" letter-spacing="1">FABRICATION</text>
+<text x="1324" y="380" fill="#ffd166" fill-opacity=".9" font-family="Poppins,Arial,sans-serif" font-size="11" letter-spacing="2">PARTS · BOLTS · WELDS · WEIGHTS</text>
+</svg>

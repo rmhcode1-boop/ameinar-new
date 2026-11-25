@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 420" preserveAspectRatio="xMidYMid slice">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06162e"/><stop offset=".55" stop-color="#0b2a55"/><stop offset="1" stop-color="#0d4a8a"/></linearGradient>
+<pattern id="g" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#6db8ff" stroke-opacity=".11"/></pattern>
+<radialGradient id="gw" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#3da5ff" stop-opacity=".4"/><stop offset="1" stop-color="#3da5ff" stop-opacity="0"/></radialGradient></defs>
+<rect width="1920" height="420" fill="url(#bg)"/><rect width="1920" height="420" fill="url(#g)"/>
+<ellipse cx="330" cy="210" rx="340" ry="200" fill="url(#gw)"/><ellipse cx="1590" cy="210" rx="340" ry="200" fill="url(#gw)"/>
+<path d="M330.0 260.0L444.3 326.0L330.0 392.0L215.7 326.0L330.0 260.0" fill="#3da5ff" fill-opacity=".14" stroke="#8fd0ff" stroke-opacity=".7" stroke-width="1.5"/>
+<path d="M310.9 284.2L402.4 337.0" stroke="#ff7a59" stroke-width="5" stroke-opacity="1" stroke-linecap="round" fill="none" />
+<path d="M356.7 310.6L284.3 352.4" stroke="#ff7a59" stroke-width="5" stroke-opacity="1" stroke-linecap="round" fill="none" />
+<path d="M261.4 312.8L352.9 365.6" stroke="#4be0b0" stroke-width="3.5" stroke-opacity="1" stroke-linecap="round" fill="none" />
+<path d="M402.4 315.0L310.9 367.8" stroke="#4be0b0" stroke-width="3.5" stroke-opacity="1" stroke-linecap="round" fill="none" />
+<path d="M330.0 160.0L444.3 226.0L330.0 292.0L215.7 226.0L330.0 160.0" fill="#3da5ff" fill-opacity=".14" stroke="#8fd0ff" stroke-opacity=".7" stroke-width="1.5"/>
+<path d="M330.0 173.2L238.5 226.0" stroke="#ffd166" stroke-width="4" stroke-opacity="1" stroke-linecap="round" fill="none" />
+<path d="M330.0 173.2L421.5 226.0" stroke="#ffd166" stroke-width="4" stroke-opacity="1" stroke-linecap="round" fill="none" />
+<path d="M360.5 190.8L269.0 243.6" stroke="#ffd166" stroke-width="4" stroke-opacity="1" stroke-linecap="round" fill="none" />
+<path d="M299.5 190.8L391.0 243.6" stroke="#ffd166" stroke-width="4" stroke-opacity="1" stroke-linecap="round" fill="none" />
+<path d="M391.0 208.4L299.5 261.2" stroke="#ffd166" stroke-width="4" stroke-opacity="1" stroke-linecap="round" fill="none" />
+<path d="M269.0 208.4L360.5 261.2" stroke="#ffd166" stroke-width="4" stroke-opacity="1" stroke-linecap="round" fill="none" />
+<path d="M421.5 226.0L330.0 278.8" stroke="#ffd166" stroke-width="4" stroke-opacity="1" stroke-linecap="round" fill="none" />
+<path d="M238.5 226.0L330.0 278.8" stroke="#ffd166" stroke-width="4" stroke-opacity="1" stroke-linecap="round" fill="none" />
+<path d="M330.0 60.0L444.3 126.0L330.0 192.0L215.7 126.0L330.0 60.0" fill="#3da5ff" fill-opacity=".14" stroke="#8fd0ff" stroke-opacity=".7" stroke-width="1.5"/>
+<path d="M330.0 73.2L421.5 126.0" stroke="#8fd0ff" stroke-width="5" stroke-opacity="1" stroke-linecap="round" fill="none" />
+<path d="M421.5 126.0L330.0 178.8" stroke="#8fd0ff" stroke-width="5" stroke-opacity="1" stroke-linecap="round" fill="none" />
+<path d="M330.0 178.8L238.5 126.0" stroke="#8fd0ff" stroke-width="5" stroke-opacity="1" stroke-linecap="round" fill="none" />
+<path d="M238.5 126.0L330.0 73.2" stroke="#8fd0ff" stroke-width="5" stroke-opacity="1" stroke-linecap="round" fill="none" />
+<path d="M364.3 93.0L314.8 121.6" stroke="#8fd0ff" stroke-width="4" stroke-opacity="1" stroke-linecap="round" fill="none" />
+<path d="M314.8 121.6L371.9 154.6" stroke="#8fd0ff" stroke-width="4" stroke-opacity="1" stroke-linecap="round" fill="none" />
+<path d="M330.0 60.0V260.0" stroke="#9fd6ff" stroke-opacity=".35" stroke-dasharray="5 6"/>
+<path d="M444.3 126.0V326.0" stroke="#9fd6ff" stroke-opacity=".35" stroke-dasharray="5 6"/>
+<path d="M330.0 192.0V392.0" stroke="#9fd6ff" stroke-opacity=".35" stroke-dasharray="5 6"/>
+<path d="M215.7 126.0V326.0" stroke="#9fd6ff" stroke-opacity=".35" stroke-dasharray="5 6"/>
+<text x="70" y="135" fill="#8fd0ff" font-family="Poppins,Arial,sans-serif" font-size="13" letter-spacing="2.5">ARCHITECTURE</text>
+<text x="70" y="235" fill="#ffd166" font-family="Poppins,Arial,sans-serif" font-size="13" letter-spacing="2.5">STRUCTURE</text>
+<text x="70" y="335" fill="#ff7a59" font-family="Poppins,Arial,sans-serif" font-size="13" letter-spacing="2.5">MEP</text>
+<path d="M1620.0 95.0L1781.1 188.0L1620.0 281.0L1458.9 188.0L1620.0 95.0" fill="#3da5ff" fill-opacity=".16" stroke="#8fd0ff" stroke-width="2"/>
+<path d="M1620.0 113.6L1748.9 188.0" stroke="#8fd0ff" stroke-width="5" stroke-opacity="1" stroke-linecap="round" fill="none" />
+<path d="M1748.9 188.0L1620.0 262.4" stroke="#8fd0ff" stroke-width="5" stroke-opacity="1" stroke-linecap="round" fill="none" />
+<path d="M1620.0 262.4L1491.1 188.0" stroke="#8fd0ff" stroke-width="5" stroke-opacity="1" stroke-linecap="round" fill="none" />
+<path d="M1491.1 188.0L1620.0 113.6" stroke="#8fd0ff" stroke-width="5" stroke-opacity="1" stroke-linecap="round" fill="none" />
+<path d="M1668.3 141.5L1598.5 181.8" stroke="#8fd0ff" stroke-width="4" stroke-opacity="1" stroke-linecap="round" fill="none" />
+<path d="M1598.5 181.8L1679.1 228.3" stroke="#8fd0ff" stroke-width="4" stroke-opacity="1" stroke-linecap="round" fill="none" />
+<path d="M1620.0 113.6L1491.1 188.0" stroke="#ffd166" stroke-width="4" stroke-opacity="1" stroke-linecap="round" fill="none" />
+<path d="M1620.0 113.6L1748.9 188.0" stroke="#ffd166" stroke-width="4" stroke-opacity="1" stroke-linecap="round" fill="none" />
+<path d="M1663.0 138.4L1534.1 212.8" stroke="#ffd166" stroke-width="4" stroke-opacity="1" stroke-linecap="round" fill="none" />
+<path d="M1577.0 138.4L1705.9 212.8" stroke="#ffd166" stroke-width="4" stroke-opacity="1" stroke-linecap="round" fill="none" />
+<path d="M1705.9 163.2L1577.0 237.6" stroke="#ffd166" stroke-width="4" stroke-opacity="1" stroke-linecap="round" fill="none" />
+<path d="M1534.1 163.2L1663.0 237.6" stroke="#ffd166" stroke-width="4" stroke-opacity="1" stroke-linecap="round" fill="none" />
+<path d="M1748.9 188.0L1620.0 262.4" stroke="#ffd166" stroke-width="4" stroke-opacity="1" stroke-linecap="round" fill="none" />
+<path d="M1491.1 188.0L1620.0 262.4" stroke="#ffd166" stroke-width="4" stroke-opacity="1" stroke-linecap="round" fill="none" />
+<path d="M1593.2 129.1L1722.0 203.5" stroke="#ff7a59" stroke-width="5" stroke-opacity="1" stroke-linecap="round" fill="none" />
+<path d="M1657.6 166.3L1555.6 225.2" stroke="#ff7a59" stroke-width="5" stroke-opacity="1" stroke-linecap="round" fill="none" />
+<path d="M1523.4 169.4L1652.2 243.8" stroke="#4be0b0" stroke-width="3.5" stroke-opacity="1" stroke-linecap="round" fill="none" />
+<path d="M1722.0 172.5L1593.2 246.9" stroke="#4be0b0" stroke-width="3.5" stroke-opacity="1" stroke-linecap="round" fill="none" />
+<circle cx="1641.5" cy="157.0" r="17" fill="#ff4d4d" fill-opacity=".22" stroke="#ff4d4d" stroke-width="2.5"/><circle cx="1641.5" cy="157.0" r="4" fill="#fff"/>
+<circle cx="1614.6" cy="191.1" r="17" fill="#ff4d4d" fill-opacity=".22" stroke="#ff4d4d" stroke-width="2.5"/><circle cx="1614.6" cy="191.1" r="4" fill="#fff"/>
+<circle cx="1625.4" cy="228.3" r="17" fill="#ff4d4d" fill-opacity=".22" stroke="#ff4d4d" stroke-width="2.5"/><circle cx="1625.4" cy="228.3" r="4" fill="#fff"/>
+<circle cx="1587.8" cy="206.6" r="17" fill="#4be0b0" fill-opacity=".22" stroke="#4be0b0" stroke-width="2.5"/><circle cx="1587.8" cy="206.6" r="4" fill="#fff"/>
+<circle cx="1593.2" cy="129.1" r="17" fill="#4be0b0" fill-opacity=".22" stroke="#4be0b0" stroke-width="2.5"/><circle cx="1593.2" cy="129.1" r="4" fill="#fff"/>
+<g font-family="Poppins,Arial,sans-serif"><rect x="1230" y="40" width="190" height="86" rx="12" fill="#06162e" fill-opacity=".7" stroke="#8fd0ff" stroke-opacity=".5"/><text x="1248" y="68" font-size="12" letter-spacing="2.5" fill="#8fd0ff">CLASH REPORT</text>
+<text x="1248" y="104" font-size="26" font-weight="600" fill="#ff7a59">12</text><text x="1292" y="102" font-size="22" fill="#fff" fill-opacity=".7">→</text><text x="1326" y="104" font-size="26" font-weight="600" fill="#4be0b0">0</text><text x="1362" y="102" font-size="12" fill="#bfe3ff" letter-spacing="1.5">OPEN</text></g>
+<g transform="translate(1840,340)" fill="none" stroke="#4be0b0" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><circle r="26" stroke-opacity=".8"/><path d="M-11 0l8 9 15-18"/></g>
+<g fill="none" stroke="#9fd6ff" stroke-opacity=".5" stroke-width="1.3"><circle cx="760" cy="95" r="34" stroke-dasharray="4 7"/><circle cx="760" cy="95" r="14"/><path d="M714 95H806M760 50V140" stroke-dasharray="10 6"/><rect x="880" y="372" width="200" height="30" stroke-dasharray="8 6"/></g>
+<g fill="#bfe3ff" fill-opacity=".65" font-family="Poppins,Arial,sans-serif" font-size="14" letter-spacing="2"><text x="805" y="78">ARCH + STR + MEP</text><text x="905" y="392">FEDERATED MODEL</text></g>
+</svg>
