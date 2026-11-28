@@ -108,3 +108,6 @@ cad-standards-banner.jpg - banner image supplied by the site owner (BIM Standard
 lod100-iso-banner.svg, lod300-iso-banner.svg, lod400-iso-banner.svg - original illustrations generated for the LOD 100 / 300 / 400 banners (no third-party source).
 lod-banner.jpg - banner image supplied by the site owner (LOD 100-500 page).
 cad-main-banner2.jpg - CAD to BIM diagram supplied by the site owner, fitted to the banner with matching background
+tekla-fabrication-banner.jpg - banner image supplied by the site owner (Fabrication Drawings page).
+erection-banner.jpg - BIM building render supplied by the site owner, fitted to the banner with matching background, for the Erection Drawings page
+tekla-connection-banner.jpg - banner image supplied by the site owner (Steel Connection Detailing page).
