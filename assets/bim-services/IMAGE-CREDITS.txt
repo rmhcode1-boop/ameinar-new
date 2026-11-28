@@ -100,9 +100,10 @@ asbuilt-banner.jpg - building model on drawings render supplied by the site owne
 existing-banner.jpg - checklist documentation render supplied by the site owner, cropped for the Existing Condition Documentation banner
 mdoc-banner.jpg - BIM modeling office render supplied by the site owner, cropped for the BIM Modeling & Documentation banner
 enrich-ai-banner.jpg - BIM data workstation render supplied by the site owner, cropped for the BIM Data Enrichment banner
-lod100-banner.svg - original illustration generated for the LOD 100 Conceptual banner (no third-party source).
-lod200-banner.svg - original illustration generated for the LOD 200 - Schematic banner (no third-party source).
+lod200-iso-banner.svg - original illustration generated for the LOD 200 - Schematic banner (no third-party source).
 lod350-banner.svg - original illustration generated for the LOD 350 - Construction banner (no third-party source).
-lod300-banner.svg - original illustration generated for the LOD 300 Detailed banner (no third-party source).
 lod500-banner.svg - original illustration generated for the LOD 500 - As-Built banner (no third-party source).
-lod400-banner.svg - original illustration generated for the LOD 400 Fabrication banner (no third-party source).
+scan-banner.jpg - banner image supplied by the site owner (Scan to BIM page).
+cad-standards-banner.jpg - banner image supplied by the site owner (BIM Standards & Deliverables page).
+lod100-iso-banner.svg, lod300-iso-banner.svg, lod400-iso-banner.svg - original illustrations generated for the LOD 100 / 300 / 400 banners (no third-party source).
+lod-banner.jpg - banner image supplied by the site owner (LOD 100-500 page).

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 420" preserveAspectRatio="xMidYMid slice">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06162e"/><stop offset=".55" stop-color="#0b2a55"/><stop offset="1" stop-color="#0d4a8a"/></linearGradient>
+<pattern id="g" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#6db8ff" stroke-opacity=".11"/></pattern>
+<linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8fd0ff" stop-opacity=".5"/><stop offset="1" stop-color="#3da5ff" stop-opacity=".14"/></linearGradient>
+<radialGradient id="gw" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#3da5ff" stop-opacity=".4"/><stop offset="1" stop-color="#3da5ff" stop-opacity="0"/></radialGradient></defs>
+<rect width="1920" height="420" fill="url(#bg)"/><rect width="1920" height="420" fill="url(#g)"/>
+<ellipse cx="330" cy="210" rx="340" ry="200" fill="url(#gw)"/><ellipse cx="1590" cy="210" rx="340" ry="200" fill="url(#gw)"/>
+<polygon points="144.1,95.8 262.2,164.0 262.2,350.0 144.1,281.8" fill="#3da5ff" fill-opacity=".16" stroke="#cfe9ff" stroke-width="1.6" stroke-opacity=".9" stroke-dasharray="9 6"/>
+<polygon points="348.1,114.4 262.2,164.0 262.2,350.0 348.1,300.4" fill="#3da5ff" fill-opacity=".1" stroke="#cfe9ff" stroke-width="1.6" stroke-opacity=".9" stroke-dasharray="9 6"/>
+<polygon points="230.0,46.2 348.1,114.4 262.2,164.0 144.1,95.8" fill="#cfe9ff" fill-opacity=".2" stroke="#cfe9ff" stroke-width="1.6" stroke-opacity=".9" stroke-dasharray="9 6"/>
+<polygon points="374.8,210.0 460.7,259.6 460.7,365.0 374.8,315.4" fill="#3da5ff" fill-opacity=".16" stroke="#cfe9ff" stroke-width="1.6" stroke-opacity=".9" stroke-dasharray="9 6"/>
+<polygon points="535.9,216.2 460.7,259.6 460.7,365.0 535.9,321.6" fill="#3da5ff" fill-opacity=".1" stroke="#cfe9ff" stroke-width="1.6" stroke-opacity=".9" stroke-dasharray="9 6"/>
+<polygon points="450.0,166.6 535.9,216.2 460.7,259.6 374.8,210.0" fill="#cfe9ff" fill-opacity=".2" stroke="#cfe9ff" stroke-width="1.6" stroke-opacity=".9" stroke-dasharray="9 6"/>
+<polygon points="32.6,264.0 110.6,309.0 110.6,375.0 32.6,330.0" fill="#3da5ff" fill-opacity=".16" stroke="#cfe9ff" stroke-width="1.6" stroke-opacity=".9" stroke-dasharray="9 6"/>
+<polygon points="172.9,273.0 110.6,309.0 110.6,375.0 172.9,339.0" fill="#3da5ff" fill-opacity=".1" stroke="#cfe9ff" stroke-width="1.6" stroke-opacity=".9" stroke-dasharray="9 6"/>
+<polygon points="95.0,228.0 172.9,273.0 110.6,309.0 32.6,264.0" fill="#cfe9ff" fill-opacity=".2" stroke="#cfe9ff" stroke-width="1.6" stroke-opacity=".9" stroke-dasharray="9 6"/>
+<g font-family="Poppins,Arial,sans-serif" font-size="13" letter-spacing="2" fill="#bfe3ff" fill-opacity=".85"><text x="565" y="300">SYMBOLS · VOLUMES</text><text x="565" y="320">SPACE ALLOCATION</text><text x="565" y="348" fill="#ffd166">AREA · HEIGHT</text><text x="565" y="368" fill="#ffd166">ORIENTATION</text></g>
+<polygon points="1620.0,95.0 1834.8,219.0 1673.7,312.0 1458.9,188.0" fill="#3da5ff" fill-opacity=".14" stroke="#8fd0ff" stroke-width="2" stroke-dasharray="10 7"/>
+<polygon points="1526.6,193.6 1578.1,163.8 1646.8,203.5 1595.3,233.3" fill="#cfe9ff" fill-opacity="0.3" stroke="#cfe9ff" stroke-width="1.8"/>
+<polygon points="1651.1,191.1 1693.0,166.9 1757.5,204.1 1715.6,228.3" fill="#4be0b0" fill-opacity="0.28" stroke="#cfe9ff" stroke-width="1.8"/>
+<g font-family="Poppins,Arial,sans-serif" font-size="10" letter-spacing="1.5" fill="#e6f3ff"><text x="1568" y="214">TOWER</text><text x="1689" y="212">PODIUM</text></g>
+<g fill="none" stroke="#ffd166" stroke-width="1.6"><path d="M1496.5 176.2L1548.0 146.5M1487.9 171.3L1505.1 181.2M1539.5 141.5L1556.6 151.4"/></g><text x="1496" y="150" fill="#ffd166" font-family="Poppins,Arial,sans-serif" font-size="12" letter-spacing="1">40 m</text>
+<g transform="translate(1856,300)"><circle r="16" fill="none" stroke="#9fd6ff" stroke-opacity=".7"/><path d="M0 -14L5 4L0 0L-5 4Z" fill="#ffd166"/><text x="-4" y="-22" fill="#bfe3ff" font-family="Poppins,Arial,sans-serif" font-size="11">N</text></g>
+<g font-family="Poppins,Arial,sans-serif" font-size="13" letter-spacing="2"><text x="1720" y="72" fill="#bfe3ff" fill-opacity=".85">SITE · MASSING</text><text x="1720" y="94" fill="#ffd166">AREA · HEIGHT</text></g>
+<circle cx="800" cy="365" r="20" fill="#ffd166" stroke="#ffd166" stroke-opacity="1" stroke-width="2"/><text x="800" y="371" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="14" font-weight="600" fill="#06162e">100</text>
+<path d="M822 365H848" stroke="#9fd6ff" stroke-opacity=".5"/>
+<circle cx="864" cy="365" r="14" fill="none" stroke="#9fd6ff" stroke-opacity="0.6" stroke-width="2"/><text x="864" y="369" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="11" font-weight="400" fill="#bfe3ff">200</text>
+<path d="M880 365H912" stroke="#9fd6ff" stroke-opacity=".5"/>
+<circle cx="928" cy="365" r="14" fill="none" stroke="#9fd6ff" stroke-opacity="0.6" stroke-width="2"/><text x="928" y="369" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="11" font-weight="400" fill="#bfe3ff">300</text>
+<path d="M944 365H976" stroke="#9fd6ff" stroke-opacity=".5"/>
+<circle cx="992" cy="365" r="14" fill="none" stroke="#9fd6ff" stroke-opacity="0.6" stroke-width="2"/><text x="992" y="369" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="11" font-weight="400" fill="#bfe3ff">350</text>
+<path d="M1008 365H1040" stroke="#9fd6ff" stroke-opacity=".5"/>
+<circle cx="1056" cy="365" r="14" fill="none" stroke="#9fd6ff" stroke-opacity="0.6" stroke-width="2"/><text x="1056" y="369" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="11" font-weight="400" fill="#bfe3ff">400</text>
+<path d="M1072 365H1104" stroke="#9fd6ff" stroke-opacity=".5"/>
+<circle cx="1120" cy="365" r="14" fill="none" stroke="#9fd6ff" stroke-opacity="0.6" stroke-width="2"/><text x="1120" y="369" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="11" font-weight="400" fill="#bfe3ff">500</text>
+<g fill="none" stroke="#9fd6ff" stroke-opacity=".5" stroke-width="1.2"><circle cx="760" cy="95" r="34" stroke-dasharray="4 7"/><circle cx="760" cy="95" r="14"/><path d="M714 95H806M760 50V140" stroke-dasharray="10 6"/></g><g fill="#bfe3ff" fill-opacity=".65" font-family="Poppins,Arial,sans-serif" font-size="14" letter-spacing="2"><text x="805" y="78">CONCEPTUAL DESIGN</text></g>
+</svg>

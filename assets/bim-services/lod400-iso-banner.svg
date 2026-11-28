@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 420" preserveAspectRatio="xMidYMid slice">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06162e"/><stop offset=".55" stop-color="#0b2a55"/><stop offset="1" stop-color="#0d4a8a"/></linearGradient>
+<pattern id="g" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#6db8ff" stroke-opacity=".11"/></pattern>
+<linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8fd0ff" stop-opacity=".5"/><stop offset="1" stop-color="#3da5ff" stop-opacity=".14"/></linearGradient>
+<radialGradient id="gw" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#3da5ff" stop-opacity=".4"/><stop offset="1" stop-color="#3da5ff" stop-opacity="0"/></radialGradient></defs>
+<rect width="1920" height="420" fill="url(#bg)"/><rect width="1920" height="420" fill="url(#g)"/>
+<ellipse cx="330" cy="210" rx="340" ry="200" fill="url(#gw)"/><ellipse cx="1590" cy="210" rx="340" ry="200" fill="url(#gw)"/>
+<polygon points="144.1,95.8 262.2,164.0 262.2,350.0 144.1,281.8" fill="url(#gl)" stroke="#cfe9ff" stroke-width="1.6" stroke-opacity=".9"/>
+<polygon points="348.1,114.4 262.2,164.0 262.2,350.0 348.1,300.4" fill="#3da5ff" fill-opacity=".2" stroke="#cfe9ff" stroke-width="1.6" stroke-opacity=".9"/>
+<polygon points="230.0,46.2 348.1,114.4 262.2,164.0 144.1,95.8" fill="#cfe9ff" fill-opacity=".26" stroke="#cfe9ff" stroke-width="1.6" stroke-opacity=".9"/>
+<path d="M144.1 126.8L262.2 195.0" stroke="#fff" stroke-opacity="0.55" stroke-width="1.2"/>
+<path d="M262.2 195.0L348.1 145.4" stroke="#fff" stroke-opacity="0.55" stroke-width="1.2"/>
+<path d="M144.1 157.8L262.2 226.0" stroke="#fff" stroke-opacity="0.55" stroke-width="1.2"/>
+<path d="M262.2 226.0L348.1 176.4" stroke="#fff" stroke-opacity="0.55" stroke-width="1.2"/>
+<path d="M144.1 188.8L262.2 257.0" stroke="#fff" stroke-opacity="0.55" stroke-width="1.2"/>
+<path d="M262.2 257.0L348.1 207.4" stroke="#fff" stroke-opacity="0.55" stroke-width="1.2"/>
+<path d="M144.1 219.8L262.2 288.0" stroke="#fff" stroke-opacity="0.55" stroke-width="1.2"/>
+<path d="M262.2 288.0L348.1 238.4" stroke="#fff" stroke-opacity="0.55" stroke-width="1.2"/>
+<path d="M144.1 250.8L262.2 319.0" stroke="#fff" stroke-opacity="0.55" stroke-width="1.2"/>
+<path d="M262.2 319.0L348.1 269.4" stroke="#fff" stroke-opacity="0.55" stroke-width="1.2"/>
+<path d="M183.5 118.5L183.5 304.5" stroke="#fff" stroke-opacity="0.4" stroke-width="1"/>
+<path d="M222.8 141.3L222.8 327.3" stroke="#fff" stroke-opacity="0.4" stroke-width="1"/>
+<path d="M305.1 139.2L305.1 325.2" stroke="#fff" stroke-opacity="0.4" stroke-width="1"/>
+<circle cx="144.1" cy="95.8" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="183.5" cy="118.5" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="222.8" cy="141.3" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="262.2" cy="164.0" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="144.1" cy="126.8" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="183.5" cy="149.5" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="222.8" cy="172.3" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="262.2" cy="195.0" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="144.1" cy="157.8" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="183.5" cy="180.5" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="222.8" cy="203.3" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="262.2" cy="226.0" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="144.1" cy="188.8" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="183.5" cy="211.5" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="222.8" cy="234.3" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="262.2" cy="257.0" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="144.1" cy="219.8" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="183.5" cy="242.5" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="222.8" cy="265.3" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="262.2" cy="288.0" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="144.1" cy="250.8" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="183.5" cy="273.5" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="222.8" cy="296.3" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="262.2" cy="319.0" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="144.1" cy="281.8" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="183.5" cy="304.5" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="222.8" cy="327.3" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="262.2" cy="350.0" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<path d="M144.1 95.8L262.2 164.0L348.1 114.4" stroke="#ff7a59" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<polygon points="374.8,210.0 460.7,259.6 460.7,365.0 374.8,315.4" fill="url(#gl)" stroke="#cfe9ff" stroke-width="1.6" stroke-opacity=".9"/>
+<polygon points="535.9,216.2 460.7,259.6 460.7,365.0 535.9,321.6" fill="#3da5ff" fill-opacity=".2" stroke="#cfe9ff" stroke-width="1.6" stroke-opacity=".9"/>
+<polygon points="450.0,166.6 535.9,216.2 460.7,259.6 374.8,210.0" fill="#cfe9ff" fill-opacity=".26" stroke="#cfe9ff" stroke-width="1.6" stroke-opacity=".9"/>
+<path d="M374.8 245.1L460.7 294.7" stroke="#fff" stroke-opacity="0.55" stroke-width="1.2"/>
+<path d="M460.7 294.7L535.9 251.3" stroke="#fff" stroke-opacity="0.55" stroke-width="1.2"/>
+<path d="M374.8 280.3L460.7 329.9" stroke="#fff" stroke-opacity="0.55" stroke-width="1.2"/>
+<path d="M460.7 329.9L535.9 286.5" stroke="#fff" stroke-opacity="0.55" stroke-width="1.2"/>
+<path d="M403.4 226.5L403.4 331.9" stroke="#fff" stroke-opacity="0.4" stroke-width="1"/>
+<path d="M432.1 243.1L432.1 348.5" stroke="#fff" stroke-opacity="0.4" stroke-width="1"/>
+<path d="M498.3 237.9L498.3 343.3" stroke="#fff" stroke-opacity="0.4" stroke-width="1"/>
+<circle cx="374.8" cy="210.0" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="403.4" cy="226.5" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="432.1" cy="243.1" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="460.7" cy="259.6" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="374.8" cy="245.1" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="403.4" cy="261.7" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="432.1" cy="278.2" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="460.7" cy="294.7" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="374.8" cy="280.3" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="403.4" cy="296.8" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="432.1" cy="313.3" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="460.7" cy="329.9" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="374.8" cy="315.4" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="403.4" cy="331.9" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="432.1" cy="348.5" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="460.7" cy="365.0" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<path d="M374.8 210.0L460.7 259.6L535.9 216.2" stroke="#ff7a59" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<polygon points="32.6,264.0 110.6,309.0 110.6,375.0 32.6,330.0" fill="url(#gl)" stroke="#cfe9ff" stroke-width="1.6" stroke-opacity=".9"/>
+<polygon points="172.9,273.0 110.6,309.0 110.6,375.0 172.9,339.0" fill="#3da5ff" fill-opacity=".2" stroke="#cfe9ff" stroke-width="1.6" stroke-opacity=".9"/>
+<polygon points="95.0,228.0 172.9,273.0 110.6,309.0 32.6,264.0" fill="#cfe9ff" fill-opacity=".26" stroke="#cfe9ff" stroke-width="1.6" stroke-opacity=".9"/>
+<path d="M32.6 297.0L110.6 342.0" stroke="#fff" stroke-opacity="0.55" stroke-width="1.2"/>
+<path d="M110.6 342.0L172.9 306.0" stroke="#fff" stroke-opacity="0.55" stroke-width="1.2"/>
+<path d="M58.6 279.0L58.6 345.0" stroke="#fff" stroke-opacity="0.4" stroke-width="1"/>
+<path d="M84.6 294.0L84.6 360.0" stroke="#fff" stroke-opacity="0.4" stroke-width="1"/>
+<path d="M141.8 291.0L141.8 357.0" stroke="#fff" stroke-opacity="0.4" stroke-width="1"/>
+<circle cx="32.6" cy="264.0" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="58.6" cy="279.0" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="84.6" cy="294.0" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="110.6" cy="309.0" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="32.6" cy="297.0" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="58.6" cy="312.0" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="84.6" cy="327.0" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="110.6" cy="342.0" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="32.6" cy="330.0" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="58.6" cy="345.0" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="84.6" cy="360.0" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<circle cx="110.6" cy="375.0" r="2.6" fill="#ffd166" stroke="#fff" stroke-width=".6"/>
+<path d="M32.6 264.0L110.6 309.0L172.9 273.0" stroke="#ff7a59" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<g font-family="Poppins,Arial,sans-serif" font-size="13" letter-spacing="2" fill="#bfe3ff" fill-opacity=".85"><text x="565" y="300">MANUFACTURING DATA</text><text x="565" y="320">CONNECTIONS · PARTS</text><text x="565" y="348" fill="#ffd166">FABRICATION</text><text x="565" y="368" fill="#ffd166">INSTALLATION</text></g>
+<g transform="translate(1530,40)"><rect width="340" height="320" rx="14" fill="#06162e" fill-opacity=".65" stroke="#8fd0ff" stroke-opacity=".6" stroke-width="1.5"/>
+<text x="30" y="34" fill="#8fd0ff" font-family="Poppins,Arial,sans-serif" font-size="12" letter-spacing="3">BOLTED SPLICE</text>
+<rect x="26" y="66" width="120" height="8" fill="#bfe3ff" fill-opacity=".7" stroke="#fff"/><rect x="26" y="74" width="120" height="50" fill="#3da5ff" fill-opacity=".45" stroke="#cfe9ff"/><rect x="26" y="124" width="120" height="8" fill="#bfe3ff" fill-opacity=".7" stroke="#fff"/><rect x="194" y="66" width="120" height="8" fill="#bfe3ff" fill-opacity=".7" stroke="#fff"/><rect x="194" y="74" width="120" height="50" fill="#3da5ff" fill-opacity=".45" stroke="#cfe9ff"/><rect x="194" y="124" width="120" height="8" fill="#bfe3ff" fill-opacity=".7" stroke="#fff"/><rect x="116" y="78" width="108" height="42" fill="#9aa6b6" fill-opacity=".9" stroke="#fff" stroke-width="1.4"/><circle cx="130" cy="90" r="4.5" fill="#ffd166" stroke="#fff" stroke-width=".8"/><path d="M124 90H136M130 84V96" stroke="#06162e" stroke-width=".8"/><circle cx="130" cy="108" r="4.5" fill="#ffd166" stroke="#fff" stroke-width=".8"/><path d="M124 108H136M130 102V114" stroke="#06162e" stroke-width=".8"/><circle cx="148" cy="90" r="4.5" fill="#ffd166" stroke="#fff" stroke-width=".8"/><path d="M142 90H154M148 84V96" stroke="#06162e" stroke-width=".8"/><circle cx="148" cy="108" r="4.5" fill="#ffd166" stroke="#fff" stroke-width=".8"/><path d="M142 108H154M148 102V114" stroke="#06162e" stroke-width=".8"/><circle cx="166" cy="90" r="4.5" fill="#ffd166" stroke="#fff" stroke-width=".8"/><path d="M160 90H172M166 84V96" stroke="#06162e" stroke-width=".8"/><circle cx="166" cy="108" r="4.5" fill="#ffd166" stroke="#fff" stroke-width=".8"/><path d="M160 108H172M166 102V114" stroke="#06162e" stroke-width=".8"/><circle cx="184" cy="90" r="4.5" fill="#ffd166" stroke="#fff" stroke-width=".8"/><path d="M178 90H190M184 84V96" stroke="#06162e" stroke-width=".8"/><circle cx="184" cy="108" r="4.5" fill="#ffd166" stroke="#fff" stroke-width=".8"/><path d="M178 108H190M184 102V114" stroke="#06162e" stroke-width=".8"/><circle cx="202" cy="90" r="4.5" fill="#ffd166" stroke="#fff" stroke-width=".8"/><path d="M196 90H208M202 84V96" stroke="#06162e" stroke-width=".8"/><circle cx="202" cy="108" r="4.5" fill="#ffd166" stroke="#fff" stroke-width=".8"/><path d="M196 108H208M202 102V114" stroke="#06162e" stroke-width=".8"/><path d="M116 66l6-6 6 6 6-6 6 6 6-6 6 6 6-6 6 6 6-6 6 6 6-6 6 6 6-6 6 6" stroke="#ff7a59" stroke-width="2" fill="none"/><g stroke="#ffd166" stroke-width="1.4" fill="none"><path d="M116 150H224M116 144v12M224 144v12"/></g><text x="170" y="170" fill="#ffd166" font-family="Poppins,Arial,sans-serif" font-size="11" text-anchor="middle">SP1 · PL 12 × 380</text><g font-family="Poppins,Arial,sans-serif" font-size="11" letter-spacing="1" fill="#9fd6ff"><text x="30" y="196">M20 8.8 × 10 · 6 mm FILLET WELD</text></g><g transform="translate(40,236)" fill="none" stroke="#4be0b0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="-4" r="9" stroke-opacity=".8"/><path d="M-4 -4l3 4 5-8"/></g><text x="60" y="236" fill="#e6f3ff" font-family="Poppins,Arial,sans-serif" font-size="13" letter-spacing="1.5">BOLTS SCHEDULED</text><g transform="translate(40,262)" fill="none" stroke="#4be0b0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="-4" r="9" stroke-opacity=".8"/><path d="M-4 -4l3 4 5-8"/></g><text x="60" y="262" fill="#e6f3ff" font-family="Poppins,Arial,sans-serif" font-size="13" letter-spacing="1.5">WELDS SPECIFIED</text><g transform="translate(40,288)" fill="none" stroke="#4be0b0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="-4" r="9" stroke-opacity=".8"/><path d="M-4 -4l3 4 5-8"/></g><text x="60" y="288" fill="#e6f3ff" font-family="Poppins,Arial,sans-serif" font-size="13" letter-spacing="1.5">PARTS MARKED</text></g>
+<circle cx="800" cy="365" r="14" fill="none" stroke="#9fd6ff" stroke-opacity="0.6" stroke-width="2"/><text x="800" y="369" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="11" font-weight="400" fill="#bfe3ff">100</text>
+<path d="M816 365H848" stroke="#9fd6ff" stroke-opacity=".5"/>
+<circle cx="864" cy="365" r="14" fill="none" stroke="#9fd6ff" stroke-opacity="0.6" stroke-width="2"/><text x="864" y="369" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="11" font-weight="400" fill="#bfe3ff">200</text>
+<path d="M880 365H912" stroke="#9fd6ff" stroke-opacity=".5"/>
+<circle cx="928" cy="365" r="14" fill="none" stroke="#9fd6ff" stroke-opacity="0.6" stroke-width="2"/><text x="928" y="369" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="11" font-weight="400" fill="#bfe3ff">300</text>
+<path d="M944 365H976" stroke="#9fd6ff" stroke-opacity=".5"/>
+<circle cx="992" cy="365" r="14" fill="none" stroke="#9fd6ff" stroke-opacity="0.6" stroke-width="2"/><text x="992" y="369" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="11" font-weight="400" fill="#bfe3ff">350</text>
+<path d="M1008 365H1034" stroke="#9fd6ff" stroke-opacity=".5"/>
+<circle cx="1056" cy="365" r="20" fill="#ffd166" stroke="#ffd166" stroke-opacity="1" stroke-width="2"/><text x="1056" y="371" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="14" font-weight="600" fill="#06162e">400</text>
+<path d="M1078 365H1104" stroke="#9fd6ff" stroke-opacity=".5"/>
+<circle cx="1120" cy="365" r="14" fill="none" stroke="#9fd6ff" stroke-opacity="0.6" stroke-width="2"/><text x="1120" y="369" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="11" font-weight="400" fill="#bfe3ff">500</text>
+<g fill="none" stroke="#9fd6ff" stroke-opacity=".5" stroke-width="1.2"><circle cx="760" cy="95" r="34" stroke-dasharray="4 7"/><circle cx="760" cy="95" r="14"/><path d="M714 95H806M760 50V140" stroke-dasharray="10 6"/></g><g fill="#bfe3ff" fill-opacity=".65" font-family="Poppins,Arial,sans-serif" font-size="14" letter-spacing="2"><text x="805" y="78">FABRICATION · ASSEMBLY</text></g>
+</svg>

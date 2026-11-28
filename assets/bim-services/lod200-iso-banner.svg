@@ -53,14 +53,16 @@
 <g fill="none" stroke="#ffd166" stroke-width="2.5" stroke-dasharray="8 6"><path d="M1620.0 157.0L1727.4 219.0L1673.7 250.0L1566.3 188.0Z"/></g>
 <text x="1612.8" y="207.5" fill="#ffd166" font-family="Poppins,Arial,sans-serif" font-size="12" letter-spacing="2">CORE</text>
 <g font-family="Poppins,Arial,sans-serif" font-size="13" letter-spacing="2"><text x="1720" y="72" fill="#bfe3ff" fill-opacity=".85">STRUCTURAL GRID</text><text x="1720" y="94" fill="#ffd166">COLUMNS · CORE</text></g>
-<circle cx="830" cy="365" r="15" fill="none" fill-opacity="1" stroke="#9fd6ff" stroke-opacity="0.6" stroke-width="2"/><text x="830" y="369" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="11" font-weight="400" fill="#bfe3ff">100</text>
-<path d="M847 365H875" stroke="#9fd6ff" stroke-opacity=".5"/>
-<circle cx="895" cy="365" r="20" fill="#ffd166" fill-opacity="1" stroke="#ffd166" stroke-opacity="1" stroke-width="2"/><text x="895" y="371" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="14" font-weight="600" fill="#06162e">200</text>
-<path d="M917 365H945" stroke="#9fd6ff" stroke-opacity=".5"/>
-<circle cx="960" cy="365" r="15" fill="none" fill-opacity="1" stroke="#9fd6ff" stroke-opacity="0.6" stroke-width="2"/><text x="960" y="369" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="11" font-weight="400" fill="#bfe3ff">300</text>
-<path d="M977 365H1010" stroke="#9fd6ff" stroke-opacity=".5"/>
-<circle cx="1025" cy="365" r="15" fill="none" fill-opacity="1" stroke="#9fd6ff" stroke-opacity="0.6" stroke-width="2"/><text x="1025" y="369" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="11" font-weight="400" fill="#bfe3ff">400</text>
-<path d="M1042 365H1075" stroke="#9fd6ff" stroke-opacity=".5"/>
-<circle cx="1090" cy="365" r="15" fill="none" fill-opacity="1" stroke="#9fd6ff" stroke-opacity="0.6" stroke-width="2"/><text x="1090" y="369" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="11" font-weight="400" fill="#bfe3ff">500</text>
+<circle cx="800" cy="365" r="14" fill="none" stroke="#9fd6ff" stroke-opacity="0.6" stroke-width="2"/><text x="800" y="369" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="11" font-weight="400" fill="#bfe3ff">100</text>
+<path d="M816 365H842" stroke="#9fd6ff" stroke-opacity=".5"/>
+<circle cx="864" cy="365" r="20" fill="#ffd166" stroke="#ffd166" stroke-opacity="1" stroke-width="2"/><text x="864" y="371" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="14" font-weight="600" fill="#06162e">200</text>
+<path d="M886 365H912" stroke="#9fd6ff" stroke-opacity=".5"/>
+<circle cx="928" cy="365" r="14" fill="none" stroke="#9fd6ff" stroke-opacity="0.6" stroke-width="2"/><text x="928" y="369" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="11" font-weight="400" fill="#bfe3ff">300</text>
+<path d="M944 365H976" stroke="#9fd6ff" stroke-opacity=".5"/>
+<circle cx="992" cy="365" r="14" fill="none" stroke="#9fd6ff" stroke-opacity="0.6" stroke-width="2"/><text x="992" y="369" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="11" font-weight="400" fill="#bfe3ff">350</text>
+<path d="M1008 365H1040" stroke="#9fd6ff" stroke-opacity=".5"/>
+<circle cx="1056" cy="365" r="14" fill="none" stroke="#9fd6ff" stroke-opacity="0.6" stroke-width="2"/><text x="1056" y="369" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="11" font-weight="400" fill="#bfe3ff">400</text>
+<path d="M1072 365H1104" stroke="#9fd6ff" stroke-opacity=".5"/>
+<circle cx="1120" cy="365" r="14" fill="none" stroke="#9fd6ff" stroke-opacity="0.6" stroke-width="2"/><text x="1120" y="369" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="11" font-weight="400" fill="#bfe3ff">500</text>
 <g fill="none" stroke="#9fd6ff" stroke-opacity=".5" stroke-width="1.2"><circle cx="760" cy="95" r="34" stroke-dasharray="4 7"/><circle cx="760" cy="95" r="14"/><path d="M714 95H806M760 50V140" stroke-dasharray="10 6"/></g><g fill="#bfe3ff" fill-opacity=".65" font-family="Poppins,Arial,sans-serif" font-size="14" letter-spacing="2"><text x="805" y="78">SCHEMATIC DESIGN</text></g>
 </svg>
