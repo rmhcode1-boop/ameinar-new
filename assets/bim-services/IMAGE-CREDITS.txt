@@ -107,3 +107,4 @@ scan-banner.jpg - banner image supplied by the site owner (Scan to BIM page).
 cad-standards-banner.jpg - banner image supplied by the site owner (BIM Standards & Deliverables page).
 lod100-iso-banner.svg, lod300-iso-banner.svg, lod400-iso-banner.svg - original illustrations generated for the LOD 100 / 300 / 400 banners (no third-party source).
 lod-banner.jpg - banner image supplied by the site owner (LOD 100-500 page).
+cad-main-banner2.jpg - CAD to BIM diagram supplied by the site owner, fitted to the banner with matching background
