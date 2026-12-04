@@ -111,3 +111,87 @@ cad-main-banner2.jpg - CAD to BIM diagram supplied by the site owner, fitted to 
 tekla-fabrication-banner.jpg - banner image supplied by the site owner (Fabrication Drawings page).
 erection-banner.jpg - BIM building render supplied by the site owner, fitted to the banner with matching background, for the Erection Drawings page
 tekla-connection-banner.jpg - banner image supplied by the site owner (Steel Connection Detailing page).
+
+/bim/ page photos from Pexels (Pexels License: free for commercial use, attribution not required), cropped:
+bim-india-site-team.jpg - Purvesh Photography, India - https://www.pexels.com/photo/32826199/
+bim-india-architecture-gurugram.jpg - Yogendra Singh, Gurugram - https://www.pexels.com/photo/5859965/
+bim-india-structural-mumbai.jpg - yajna S R, Mumbai - https://www.pexels.com/photo/20591230/
+bim-india-services-delhi.jpg - Infinity lifespaces, Delhi - https://www.pexels.com/photo/30580528/
+abim-india-academic-building-pune.jpg - "Current Status of IIIT Pune.jpg" (CC0, Wikimedia Commons; resized and cropped)
+abim-india-slab-work-chennai.jpg - "Men working on roof.jpg", Sholinganallur, Chennai (CC0, Wikimedia Commons; resized)
+
+/bim/mep-services/ page photos from Pexels (Pexels License), cropped/resized:
+mep-india-installation-delhi.jpg - Infinity lifespaces, Delhi - https://www.pexels.com/photo/30592258/
+mep-india-plant-ahmedabad.jpg - Kalpesh Damor, Ahmedabad - https://www.pexels.com/photo/18920790/
+
+Interior & Exterior Modeling page photos from Pexels (Pexels License), cropped/resized:
+ie-india-interior-kochi.jpg - Liva Kitchens And Interiors, Kochi - https://www.pexels.com/photo/33452539/
+ie-india-exterior-pinjore.jpg - TrustStone - Real Estate Agency, Pinjore - https://www.pexels.com/photo/38816767/
+a3d-india-academic-block-hyderabad.jpg - "Imt Hyderabad Acd Block.jpg" (CC0, Wikimedia Commons; resized)
+a3d-india-housing-under-construction.jpg - "Housing unit construction.jpg", Tamil Nadu (CC0, Wikimedia Commons; resized and cropped)
+a3d-india-completed-towers-mumbai.jpg - "A skyscraper in Mumbai from railway station.jpg" by Nicolas Vigier (CC0, Wikimedia Commons; resized)
+
+Visualization & Rendering page images from Pexels (Pexels License), cropped/resized:
+vis-india-house-exterior.jpg - Rahul Bhagat, Ajodhya, West Bengal - https://www.pexels.com/photo/37129015/
+vis-india-interior-bengaluru.jpg - Houzlook .com, Bengaluru - https://www.pexels.com/photo/3797991/
+
+Design Coordination page photos from Pexels (Pexels License), cropped/resized:
+coord-india-site-discussion.jpg - Envision Bharadwaj & Co LLP (location not stated on the photo page) - https://www.pexels.com/photo/38763816/
+coord-india-drawing-review-mohali.jpg - Nishant Aneja, Mohali, Punjab - https://www.pexels.com/photo/24525165/
+
+Rebar Modeling & Detailing page photos from Pexels (Pexels License), cropped/resized:
+rebar-india-grid-odisha.jpg - DIPUN'S Gallery, Tandara, Odisha - https://www.pexels.com/photo/39732529/
+rebar-india-concrete-pour-mumbai.jpg - yajna S R, Mumbai - https://www.pexels.com/photo/20591230/
+doc-india-team-drawing-review.jpg - cropped from an image supplied by the site owner.
+doc-india-office-facade-hyderabad.jpg - "TGSRTC Head Quaters, RTC X Roads, Hyderabad.jpg" (CC0, Wikimedia Commons; resized)
+
+Tekla Steel Detailing page photo from Pexels (Pexels License), resized:
+tekla-steel-frame-braced.jpg - https://www.pexels.com/photo/32239084/
+
+Structural Drawings & BOQs page drawings (replaces sdb-foundation-plan.jpg on this page):
+sdb-steel-framing-plan.jpg, sdb-connection-details.jpg - cropped from "Renovation of Building 107 Steel Framing Plans, Foundation Plan and Details, March 28, 1994" DPLA (Public domain, Wikimedia Commons)
+
+s3d-model-building-frame.jpg - original 3D model render generated for the Structural 3D Modeling page (no third-party source).
+s3d-model-foundation-columns.jpg - original 3D model render generated for the Structural 3D Modeling page (no third-party source).
+
+Scan to BIM page photo from Pexels (Pexels License), cropped/resized:
+scan-bim-modeling-workstation.jpg - https://www.pexels.com/photo/19895882/
+
+cad-to-bim-plan-model.svg - original illustration generated for the CAD to BIM page (no third-party source).
+lod-model-stages.jpg - original 3D model renders generated for the LOD 100-500 page (no third-party source).
+
+3D Laser Scanning page photo from Pexels (Pexels License), cropped/resized:
+scan-surveyor-site-instrument.jpg - akoonie - https://www.pexels.com/photo/30379883/
+
+pcp-mep-services-model.jpg - original 3D rendering generated for the Point Cloud Processing page (no third-party source).
+
+scan-surveyor-total-station.jpg - image supplied by the site owner (3D Laser Scanning page).
+
+existing-condition-checklist.jpg - image supplied by the site owner (Existing Condition Documentation page).
+
+mdoc-engineers-tablet-review.jpg - image supplied by the site owner (BIM Modeling & Documentation page).
+
+2D/3D CAD Conversion page photo from Pexels (Pexels License), resized:
+cad-2d-drawing-3d-view.jpg - https://www.pexels.com/photo/8837511/
+scan-as-built-exploded-model.jpg - original 3D model render generated for the Accurate As-Built Models page (no third-party source).
+
+enrich-team-model-review.jpg - image supplied by the site owner (BIM Data Enrichment page).
+
+BIM Standards & Deliverables page photo from Pexels (Pexels License), cropped/resized:
+cad-standards-site-drawing-review.jpg - Mikael Blomkvist - https://www.pexels.com/photo/8961133/
+
+lod100/200/300/350/400/500-building-model.jpg - original 3D renderings generated for the six LOD pages (no third-party source).
+
+Electrical (Power & Lighting) Modeling page photo from Pexels (Pexels License), cropped/resized:
+electrical-ceiling-light-install.jpg - Antoni Shkraba - https://www.pexels.com/photo/4981772/
+mep-clash-detection-model.jpg - original 3D model render generated for the Coordination & Clash Detection page (no third-party source).
+
+hvac-duct-installation.jpg - "1-24-24 SRPPF HVAC (54439607290).jpg", Savannah River Site (Public domain, Wikimedia Commons; resized) - Mechanical (HVAC) Modeling page.
+pfp-fire-pipework-render.jpg - original 3D rendering generated for the Plumbing & Fire Fighting Modeling page (no third-party source).
+msd-drawing-desk.jpg - original illustration generated for the Shop Drawings & Documentation page (no third-party source).
+
+fab-frame-assembly-drawing.svg - original drawing generated for the Fabrication Drawings page (no third-party source).
+tekla-erection-frame-model.jpg - original 3D model render generated for the Erection Drawings page (no third-party source).
+
+Steel Connection Detailing page photo from Pexels (Pexels License), cropped/resized:
+steel-column-base-plate-bolts.jpg - Peter Dyllong - https://www.pexels.com/photo/36449518/
