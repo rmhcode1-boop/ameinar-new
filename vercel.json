@@ -1,4 +1,31 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/bim/mep-services/mep-bim-clash-detection-services",
+      "destination": "/bim/mep-services/coordination-clash-detection",
+      "permanent": true
+    },
+    {
+      "source": "/bim/mep-services/mep-bim-shop-drawing-services",
+      "destination": "/bim/mep-services/shop-drawings-documentation",
+      "permanent": true
+    },
+    {
+      "source": "/bim/mep-services/hvac-bim-modeling-services",
+      "destination": "/bim/mep-services/mechanical-hvac-modeling",
+      "permanent": true
+    },
+    {
+      "source": "/bim/mep-services/electrical-bim-modeling-services",
+      "destination": "/bim/mep-services/electrical-power-lighting-modeling",
+      "permanent": true
+    },
+    {
+      "source": "/bim/mep-services/plumbing-fire-fighting-bim-services",
+      "destination": "/bim/mep-services/plumbing-fire-fighting-modeling",
+      "permanent": true
+    }
+  ]
 }
