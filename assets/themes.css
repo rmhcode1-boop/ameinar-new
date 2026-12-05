@@ -1,0 +1,325 @@
+/* Themes for the Ameinar site. Normal is the original design: colour rules are
+   scoped to html[data-theme], except the banner rules. See theme-switcher.js. */
+
+/* ---------- palettes ---------- */
+html[data-theme="dark"] {
+  --th-body: #121218;
+  --th-card: #1c1c25;
+  --th-alt: #17171f;
+  --th-deep: #08080c;
+  --th-field: #23232e;
+  --th-ink: #ffffff;
+  --th-text: #d2d2dc;
+  --th-line: #363645;
+  --th-acc1: #ff6b6b;
+  --th-acc2: #f8955b;
+  --th-acc1-text: #ff8585;
+  --th-acc2-text: #ffa974;
+  --th-on-acc: #14080a;
+  --th-link: #8fc2ff;
+  --th-hover: #2a2a37;
+  --th-header: #17171f;
+  color-scheme: dark;
+}
+
+html[data-theme="violet"] {
+  --th-body: #f2f7ff;
+  --th-card: #ffffff;
+  --th-alt: #e3efff;
+  --th-deep: #082765;
+  --th-field: #ffffff;
+  --th-ink: #0a2761;
+  --th-text: #3b4d72;
+  --th-line: #c2d8f8;
+  --th-acc1: #1d4ed8;
+  --th-acc2: #0369a1;
+  --th-acc1-text: #1d4ed8;
+  --th-acc2-text: #035f94;
+  --th-on-acc: #ffffff;
+  --th-link: #1d4ed8;
+  --th-hover: #e3efff;
+  --th-header: #e3efff;
+  --th-grad-main: linear-gradient(100deg, #0b3aa8 0%, #1d4ed8 50%, #0369a1 100%);
+  --th-grad-deep: linear-gradient(135deg, #04153f 0%, #0a3382 55%, #075394 100%);
+  --th-grad-soft: linear-gradient(135deg, #eef5ff 0%, #dbeaff 55%, #dcf2ff 100%);
+  color-scheme: light;
+}
+
+/* theme variables used by the exported theme and the hand-written page styles */
+html[data-theme] body {
+  --wdtBodyBGColor: var(--th-body);
+  --wdtBodyTxtColor: var(--th-text);
+  --wdtHeadAltColor: var(--th-ink);
+  --wdtLinkColor: var(--th-ink);
+  --wdtLinkHoverColor: var(--th-acc2-text);
+  --wdtPrimaryColor: var(--th-acc1);
+  --wdtTertiaryColor: var(--th-alt);
+  --wdtQuaternaryColor: var(--th-alt);
+  --wdtBorderColor: var(--th-line);
+  --e-global-color-accent: var(--th-acc2);
+  --wdt-elementor-color-accent: var(--th-acc2);
+  --wdt-elementor-color-secondary: var(--th-acc2);
+  background-color: var(--th-body) !important;
+  color: var(--th-text);
+}
+html[data-theme="dark"] body { --wdtPrimaryColorRgb: 255,107,107; --wdtBodyBGColorRgb: 18,18,24; --wdtHeadAltColorRgb: 8,8,12; }
+html[data-theme="violet"] body { --wdtPrimaryColorRgb: 29,78,216; --wdtBodyBGColorRgb: 242,247,255; --wdtHeadAltColorRgb: 10,39,97; }
+
+/* the faint path artwork behind the page is drawn for a white background */
+html[data-theme="dark"] body.custom-background { background-image: none !important; }
+
+/* ---------- tagged roles ---------- */
+html[data-theme] [data-th-bg="card"] { background-color: var(--th-card) !important; }
+html[data-theme] [data-th-bg="alt"] { background-color: var(--th-alt) !important; }
+html[data-theme="violet"] [data-th-bg="deep"] { background-color: var(--th-deep) !important; }
+html[data-theme="dark"] [data-th-bg="deep"] { background-color: var(--th-deep) !important; }
+html[data-theme] [data-th-bg="acc1"] { background-color: var(--th-acc1) !important; }
+html[data-theme] [data-th-bg="acc2"] { background-color: var(--th-acc2) !important; }
+html[data-theme] [data-th-grad] { background-image: none !important; background-color: var(--th-card) !important; }
+
+html[data-theme] [data-th-fg="ink"] { color: var(--th-ink) !important; }
+html[data-theme] [data-th-fg="muted"] { color: var(--th-text) !important; }
+html[data-theme] [data-th-fg="brand"] { color: var(--th-link) !important; }
+html[data-theme] [data-th-fg="acc1"] { color: var(--th-acc1-text) !important; }
+html[data-theme] [data-th-fg="acc2"] { color: var(--th-acc2-text) !important; }
+html[data-theme] a[data-th-fg="ink"]:hover,
+html[data-theme] a[data-th-fg="muted"]:hover { color: var(--th-acc1-text) !important; }
+
+html[data-theme] [data-th-bd] { border-color: var(--th-line) !important; }
+
+/* text sitting on an accent fill */
+html[data-theme] [data-th-bg^="acc"],
+html[data-theme] [data-th-bg^="acc"] * { color: var(--th-on-acc) !important; }
+
+/* gradient blue theme: dark sections always carry light text */
+html[data-theme="violet"] [data-th-bg="deep"][data-th-fg="ink"],
+html[data-theme="violet"] [data-th-bg="deep"] [data-th-fg="ink"] { color: #ffffff !important; }
+html[data-theme="violet"] [data-th-bg="deep"] [data-th-fg="muted"] { color: #c8dcfa !important; }
+html[data-theme="violet"] [data-th-bg="deep"] [data-th-fg="acc1"] { color: #8ecbff !important; }
+html[data-theme="violet"] [data-th-bg="deep"] [data-th-fg="acc2"] { color: #a5dcff !important; }
+/* ...but light cards nested inside them keep dark text */
+html[data-theme="violet"] [data-th-bg="deep"] [data-th-bg="card"] [data-th-fg="ink"] { color: var(--th-ink) !important; }
+
+/* ---------- header and navigation ---------- */
+html[data-theme] #header .elementor-element-d5cba64 { background-color: var(--th-header) !important; }
+html[data-theme] #header .wdt-primary-nav > li > a,
+html[data-theme] #header .wdt-primary-nav > li > a span,
+html[data-theme] #header .wdt-content-title,
+html[data-theme] #header .wdt-content-title a,
+html[data-theme] #header .wdt-content-subtitle,
+html[data-theme] #header .wdt-content-subtitle a { color: var(--th-ink) !important; }
+html[data-theme] #header .wdt-primary-nav > li > a:hover,
+html[data-theme] #header .wdt-primary-nav > li > a:hover span { color: var(--th-acc1-text) !important; }
+html[data-theme] #header .wdt-content-icon svg { color: var(--th-ink) !important; fill: var(--th-ink) !important; }
+html[data-theme] #header .wdt-content-icon svg .circel-calls { fill: none !important; }
+html[data-theme] #header .menu-trigger,
+html[data-theme] #header .menu-trigger span { color: var(--th-ink) !important; }
+html[data-theme] #header .menu-trigger i,
+html[data-theme] #header .menu-trigger i::before,
+html[data-theme] #header .menu-trigger i::after { background-color: var(--th-ink) !important; }
+
+/* dropdowns */
+html[data-theme] .ameinar-submenu,
+html[data-theme] .ameinar-flyout { background: var(--th-card) !important; box-shadow: 0 16px 40px rgba(0, 0, 0, .35); }
+html[data-theme] .ameinar-submenu a,
+html[data-theme] .ameinar-submenu a span { color: var(--th-ink) !important; }
+html[data-theme] .ameinar-submenu a:hover,
+html[data-theme] .ameinar-submenu a:focus-visible,
+html[data-theme] .ameinar-submenu a:hover span { background: var(--th-hover) !important; color: var(--th-acc1-text) !important; }
+
+/* mobile off-canvas menu */
+html[data-theme] .mobile-menu,
+html[data-theme] .mobile-menu ul,
+html[data-theme] .mobile-menu li { background-color: var(--th-card) !important; border-color: var(--th-line) !important; }
+html[data-theme] .mobile-menu a,
+html[data-theme] .mobile-menu a span { color: var(--th-ink) !important; }
+html[data-theme] .mobile-menu .ameinar-submenu,
+html[data-theme] .mobile-menu .ameinar-flyout { box-shadow: none; }
+@media (max-width: 1024px) {
+  html[data-theme] .ameinar-submenu,
+  html[data-theme] .ameinar-flyout { box-shadow: none; }
+}
+
+/* ---------- banners: original photo colours in every theme (these rules also apply to Normal) ---------- */
+.main-title-section-wrapper > .main-title-section-bg::after { content: none !important; }
+.main-title-section-wrapper .main-title-section h1,
+.main-title-section-wrapper .main-title-section .bs-banner,
+.main-title-section-wrapper .breadcrumb,
+.main-title-section-wrapper .breadcrumb a:not(:hover),
+.main-title-section-wrapper .breadcrumb span { color: #ffffff !important; }
+.main-title-section-wrapper .main-title-section h1,
+.main-title-section-wrapper .main-title-section .bs-banner,
+.main-title-section-wrapper .breadcrumb,
+.main-title-section-wrapper .breadcrumb a,
+.main-title-section-wrapper .breadcrumb span { text-shadow: 0 1px 2px rgba(0, 0, 0, .8), 0 0 10px rgba(0, 0, 0, .5); }
+
+/* ---------- buttons ---------- */
+html[data-theme="violet"] .bim-btn:not(.bs-btn-outline),
+html[data-theme="violet"] .wdt-button,
+html[data-theme="violet"] input[type="submit"],
+html[data-theme="violet"] button[type="submit"],
+html[data-theme="violet"] .metform-submit-btn,
+html[data-theme="violet"] .ameinar-cta-btn--filled {
+  background-image: var(--th-grad-main) !important;
+  color: #ffffff !important;
+  border-color: transparent !important;
+}
+html[data-theme="violet"] .bim-btn:not(.bs-btn-outline) *,
+html[data-theme="violet"] .wdt-button *,
+html[data-theme="violet"] .metform-submit-btn * { color: #ffffff !important; }
+html[data-theme] .bs-btn-outline { background: transparent !important; color: var(--th-ink) !important; box-shadow: inset 0 0 0 2px var(--th-ink); }
+html[data-theme] .bs-btn-outline:hover,
+html[data-theme] .bs-btn-outline:focus-visible { background: var(--th-ink) !important; color: var(--th-body) !important; }
+
+/* ---------- forms ---------- */
+html[data-theme] input:not([type="submit"]):not([type="button"]):not([type="checkbox"]):not([type="radio"]),
+html[data-theme] textarea,
+html[data-theme] select,
+html[data-theme] .select2-container .select2-selection,
+html[data-theme] .select2-dropdown,
+html[data-theme] .mf-input-wrapper [class*="__control"],
+html[data-theme] .mf-input-wrapper [class*="__menu"] {
+  background-color: var(--th-field) !important;
+  border-color: var(--th-line) !important;
+  color: var(--th-ink) !important;
+}
+html[data-theme] input::placeholder,
+html[data-theme] textarea::placeholder { color: var(--th-text) !important; opacity: .75; }
+html[data-theme] option { background-color: var(--th-field); color: var(--th-ink); }
+html[data-theme] .select2-selection__rendered,
+html[data-theme] .select2-results__option,
+html[data-theme] .mf-input-wrapper [class*="__single-value"],
+html[data-theme] .mf-input-wrapper [class*="__placeholder"],
+html[data-theme] .mf-input-wrapper [class*="__option"] { color: var(--th-ink) !important; }
+html[data-theme] .mf-input-wrapper [class*="__option--is-focused"],
+html[data-theme] .select2-results__option--highlighted { background-color: var(--th-hover) !important; }
+
+/* ---------- footer ---------- */
+html[data-theme="violet"] #footer .elementor-top-section { background-color: var(--th-deep) !important; }
+html[data-theme="violet"] #footer .elementor-top-section > .elementor-background-overlay {
+  background: var(--th-grad-deep) !important;
+  opacity: .88 !important;
+}
+html[data-theme="dark"] #footer .elementor-top-section > .elementor-background-overlay { background-color: #050508; opacity: .7; }
+html[data-theme] #footer [data-th-fg="ink"] { color: #ffffff !important; }
+
+/* ---------- logos that need a light backing ---------- */
+html[data-theme] .cert-card,
+html[data-theme] .cert-logo,
+html[data-theme] .partner-logo { background-color: #ffffff !important; }
+html[data-theme] .cert-card * { color: #200233 !important; }
+
+/* ---------- smooth switching ---------- */
+html.th-anim,
+html.th-anim *,
+html.th-anim *::before,
+html.th-anim *::after {
+  transition: background-color .4s ease, color .4s ease, border-color .4s ease, fill .4s ease, box-shadow .4s ease !important;
+}
+html.th-scan *,
+html.th-scan *::before,
+html.th-scan *::after { transition: none !important; }
+@media (prefers-reduced-motion: reduce) {
+  html.th-anim, html.th-anim *, html.th-anim *::before, html.th-anim *::after { transition: none !important; }
+}
+
+/* ---------- switcher control ---------- */
+.ameinar-theme { position: relative; flex: none; width: auto; margin-left: 18px; align-self: center; z-index: 10000; font-family: Poppins, sans-serif; }
+.ameinar-theme button { font-family: inherit; text-transform: none; letter-spacing: 0; box-shadow: none; line-height: 1; margin: 0; cursor: pointer; }
+.ameinar-theme svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+.ameinar-theme .ameinar-theme-toggle {
+  display: inline-flex; align-items: center; justify-content: center; width: 42px; height: 42px; padding: 0;
+  border: 1px solid #d9d6df; border-radius: 999px; background: #ffffff; color: #200233;
+  font-size: 13px; font-weight: 600; transition: border-color .25s, transform .25s;
+}
+.ameinar-theme .ameinar-theme-toggle:hover { border-color: #ff5e5e; transform: translateY(-1px); background: #ffffff; color: #200233; }
+.ameinar-theme-current { display: inline-flex; }
+.ameinar-theme-menu {
+  position: absolute; top: calc(100% + 10px); right: 0; min-width: 210px; padding: 8px;
+  border: 1px solid #e6e3ea; border-radius: 14px; background: #ffffff; box-shadow: 0 18px 44px rgba(32, 2, 51, .18);
+}
+.ameinar-theme-menu[hidden] { display: none; }
+.ameinar-theme .ameinar-theme-menu button {
+  display: flex; align-items: center; gap: 12px; width: 100%; padding: 8px 10px;
+  border: 0; border-radius: 10px; background: transparent; color: #200233;
+  font-size: 14px; font-weight: 500; text-align: left; white-space: nowrap;
+}
+.ameinar-theme .ameinar-theme-menu button:hover,
+.ameinar-theme .ameinar-theme-menu button:focus-visible { background: #f4f2f8; color: #200233; }
+.ameinar-theme button:focus-visible { outline: 2px solid #2455d6; outline-offset: 2px; }
+.ameinar-theme-icon { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 50%; }
+.ameinar-theme-icon--normal { background: #fff1ea; color: #d9631f; }
+.ameinar-theme-icon--dark { background: #1c1c25; color: #ffffff; }
+.ameinar-theme-icon--violet { background: linear-gradient(135deg, #0a3382, #1d4ed8 50%, #38bdf8); color: #ffffff; }
+.ameinar-theme-label { flex: 1; }
+.ameinar-theme-tick { display: inline-flex; visibility: hidden; }
+.ameinar-theme [aria-checked="true"] .ameinar-theme-tick { visibility: visible; }
+
+html[data-theme] .ameinar-theme .ameinar-theme-toggle,
+html[data-theme] .ameinar-theme .ameinar-theme-toggle:hover,
+html[data-theme] .ameinar-theme-menu { background: var(--th-card); color: var(--th-ink); border-color: var(--th-line); }
+html[data-theme] .ameinar-theme .ameinar-theme-menu button { color: var(--th-ink); }
+html[data-theme] .ameinar-theme .ameinar-theme-menu button:hover,
+html[data-theme] .ameinar-theme .ameinar-theme-menu button:focus-visible { background: var(--th-hover); }
+
+#header .elementor-element-6c3e833 > .elementor-widget-wrap:has(> .ameinar-theme) { flex-wrap: nowrap; align-items: center; justify-content: flex-end; }
+@media (max-width: 1300px) {
+  .ameinar-theme { margin-left: 10px; }
+}
+
+/* the exported header column clips its content; let the theme menu drop below it */
+body #header .elementor-element-6c3e833,
+body #header .elementor-element-6c3e833 > .elementor-widget-wrap,
+body #header .elementor-element-d5cba64,
+body #header .elementor-element-d5cba64 > .elementor-container { overflow: visible !important; }
+
+/* footer social buttons keep their white circles and dark glyphs */
+html[data-theme] #footer .elementor-icon-list-items [data-th-bg="card"] { background-color: #ffffff !important; }
+html[data-theme] #footer .elementor-icon-list-items [data-th-bg="card"],
+html[data-theme] #footer .elementor-icon-list-items [data-th-bg="card"] * { color: #200233 !important; }
+html[data-theme] #footer .elementor-icon-list-items [data-th-bg="card"] svg { fill: #200233 !important; }
+
+/* carousel dots */
+html[data-theme="dark"] .wdt-swiper-pagination .swiper-pagination-bullet:not(.swiper-pagination-bullet-active) { filter: invert(.85); }
+
+/* rotating "Get in Touch" ring: dark lettering needs a light disc behind it */
+html[data-theme="dark"] .wdt-rotate-image { background: rgba(255, 255, 255, .9); border-radius: 50%; }
+
+/* keep the mobile header exactly as tall as before: the button overflows a slot
+   the size of the menu icon instead of stretching the bar */
+@media (max-width: 1024px) {
+  .ameinar-theme { display: flex; align-items: center; height: 20px; }
+  .ameinar-theme-menu { top: calc(100% + 22px); }
+}
+
+/* dim, not brighten, the page behind the open mobile menu */
+html[data-theme="dark"] .mobile-nav-container .overlay { background-color: rgba(0, 0, 0, .7) !important; }
+
+/* ---------- gradient blue surfaces ----------
+   The theme keeps the internal name "violet" so saved choices still work.
+   data-th-plain marks elements that had no background image of their own, so
+   laying a gradient on them cannot hide a photo. */
+html[data-theme="violet"] body {
+  background-image: linear-gradient(180deg, #f6faff 0%, #e6f0ff 45%, #eef9ff 100%) !important;
+}
+html[data-theme="violet"] [data-th-bg="card"][data-th-plain] { background-image: linear-gradient(180deg, #ffffff 0%, #f3f8ff 100%); }
+html[data-theme="violet"] [data-th-bg="alt"][data-th-plain] { background-image: var(--th-grad-soft) !important; }
+html[data-theme="violet"] [data-th-bg="deep"][data-th-plain] { background-image: var(--th-grad-deep) !important; }
+html[data-theme="violet"] [data-th-bg^="acc"][data-th-plain] { background-image: var(--th-grad-main) !important; }
+html[data-theme="violet"] #header .elementor-element-d5cba64 { background-image: var(--th-grad-soft) !important; }
+
+/* remaining coral/orange details: tick marks, rules and card edges turn blue */
+html[data-theme="violet"] .bim-page,
+html[data-theme="violet"] .cert-section,
+html[data-theme="violet"] .svc-page,
+html[data-theme="violet"] .svh-page,
+html[data-theme="violet"] .sq-page {
+  --bim-coral: #1d4ed8; --bim-orange: #0369a1;
+  --cert-coral: #1d4ed8; --cert-orange: #1d4ed8;
+  --svc-coral: #1d4ed8; --svc-orange: #0369a1;
+  --svh-coral: #1d4ed8; --svh-orange: #0369a1;
+  --sq-coral: #1d4ed8; --sq-orange: #38bdf8;
+}
+html[data-theme="violet"] .who-card,
+html[data-theme="violet"] .cert-info { border-top-color: #1d4ed8 !important; }
+html[data-theme="violet"] .vm-text h3::after { background: linear-gradient(90deg, #1d4ed8, #38bdf8); }

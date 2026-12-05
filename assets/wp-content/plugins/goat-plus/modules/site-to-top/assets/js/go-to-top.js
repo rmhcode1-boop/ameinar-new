@@ -8,11 +8,14 @@
             var $min         = 200;
             var $inDelay     = 600;
             var $outDelay    = 400;
-            var $scrollSpeed = 300;
-            var $easingType  = 'linear';            
+            var $easingType  = 'linear';
 
             $( $back_to_top ).hide().on("click",function(e){
-                $('html, body').animate({scrollTop:0}, $scrollSpeed, $easingType);
+                // The browser's own smooth scroll. It keeps moving even while the page
+                // is busy, unlike a script animation. Do not add a jQuery scrollTop
+                // animation here: it fights the CSS "scroll-behavior: smooth" and lags.
+                var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+                window.scrollTo({ top: 0, behavior: reduce ? 'instant' : 'smooth' });
                 $('#back-to-top-hover').stop().animate({'opacity': 0 }, $inDelay, $easingType);
                 return false;
             }).hover(function(){
@@ -25,21 +28,15 @@
                 }, 700, 'linear');
             });
 
+            // Fade only when visibility actually changes, so scroll events don't
+            // queue up a long backlog of animations.
+            var $shown = false;
             $(window).scroll(function(){
-                var $sd = $(window).scrollTop();
-                if(typeof document.body.style.maxHeight === "undefined") {
-                    $($back_to_top).css({
-                        'position': 'absolute',
-                        'top': sd + $(window).height() - 50
-                    });
-                }
-
-                if ( $sd > $min ){
-                    $($back_to_top).fadeIn($inDelay);
-                } else {
-                    $($back_to_top).fadeOut($outDelay);
-                }
+                var show = $(window).scrollTop() > $min;
+                if (show === $shown) return;
+                $shown = show;
+                $back_to_top.stop(true, true)[show ? 'fadeIn' : 'fadeOut'](show ? $inDelay : $outDelay);
             });
         }
     });
-})(jQuery);  
+})(jQuery);  
