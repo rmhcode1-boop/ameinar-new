@@ -1,4 +1,4 @@
-/* Ameinar theme switcher: Normal (default) / Dark / Gradient Blue.
+/* Ameinar theme switcher: Normal (default) and five light two-colour themes.
    The choice is stored in localStorage and applied on every page. The switcher
    (an icon-only button) is shown in the navigation bar of every page.
 
@@ -11,16 +11,20 @@
 
   var KEY = 'ameinar-theme';
   var root = document.documentElement;
+  var DROP = '<path d="M12 3s6 6.4 6 11a6 6 0 0 1-12 0c0-4.600 6-11 6-11z"/><path d="M9 14.5a3 3 0 0 0 3 3"/>';
   var THEMES = [
     { id: 'normal', label: 'Normal', icon: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>' },
-    { id: 'dark', label: 'Dark', icon: '<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>' },
-    { id: 'violet', label: 'Gradient Blue', icon: '<path d="M12 3s6 6.4 6 11a6 6 0 0 1-12 0c0-4.600 6-11 6-11z"/><path d="M9 14.5a3 3 0 0 0 3 3"/>' }
+    { id: 'navygold', label: 'Navy & Gold', icon: DROP },
+    { id: 'navyteal', label: 'Navy & Teal', icon: DROP },
+    { id: 'forest', label: 'Forest & Sand', icon: DROP },
+    { id: 'maroon', label: 'Maroon & Cream', icon: DROP },
+    { id: 'charcoal', label: 'Charcoal & Copper', icon: DROP }
   ];
 
   function stored() {
     try {
       var t = localStorage.getItem(KEY);
-      return t === 'dark' || t === 'violet' ? t : 'normal';
+      return THEMES.some(function (x) { return x.id === t; }) ? t : 'normal';
     } catch (e) { return 'normal'; }
   }
 

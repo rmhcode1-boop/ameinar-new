@@ -1,0 +1,127 @@
+Photos from Wikimedia Commons, CC0 or public domain, resized to 1200px.
+
+arch-blue-glass-high-rise-towers.jpg - "Vaper in da House (Unsplash).jpg" (CC0) - used on bim/structural-bim/lod-100-500/index.html
+arch-city-towers-against-a-pale-sky.jpg - "Skyscraper and high-rises (Unsplash).jpg" (CC0) - used on bim/structural-bim/lod-100-500/lod-100-conceptual/index.html
+arch-cluster-of-high-rise-buildings-in-a-city.jpg - "Skyscrapers in fog (Unsplash).jpg" (CC0) - used on bim/structural-bim/lod-100-500/lod-200-schematic/index.html
+arch-curved-patterned-building-facade.jpg - "Abstract spiral pattern (Unsplash).jpg" (CC0) - used on bim/index.html
+arch-dark-glass-towers-viewed-from-the-street.jpg - "Glass House (Unsplash).jpg" (CC0) - used on bim/structural-bim/lod-100-500/lod-100-conceptual/index.html
+arch-facade-with-repeating-vertical-fins.jpg - "Skyscraper windows (Unsplash).jpg" (CC0) - used on bim/structural-bim/lod-100-500/lod-500-as-built/index.html
+arch-glass-and-steel-cone-roof-over-a-brick-tower.jpg - "Steel architecture (Unsplash).jpg" (CC0) - used on bim/structural-bim/cad-to-bim/2d-3d-cad-conversion/index.html
+arch-glass-fronted-institutional-building-in-winter.jpg - "Centennial Building renovation and new courthouse plans revealed Dévoilement des plans pour la rénovation de l’édifice du Centenaire et la construction d’un nouveau palais de justice (32092016334).jpg" (Public domain) - used on bim/structural-bim/lod-100-500/lod-200-schematic/index.html
+arch-glass-office-building-against-a-blue-sky.jpg - "Glass facade edge (Unsplash).jpg" (CC0) - used on bim/architectural-bim/architectural-3d-modeling/index.html
+arch-glass-office-building-with-a-curved-link-bridge.jpg - "Glass wall (Unsplash).jpg" (CC0) - used on bim/architectural-bim/architectural-3d-modeling/index.html
+arch-glass-towers-seen-from-below-against-clouds.jpg - "Clouds in a tall glass facade (Unsplash).jpg" (CC0) - used on bim/structural-bim/lod-100-500/lod-200-schematic/index.html
+arch-grid-of-a-glass-curtain-wall-facade.jpg - "Glass-covered facade (Unsplash).jpg" (CC0) - used on bim/structural-bim/lod-100-500/index.html
+arch-reflective-window-grid-on-an-office-facade.jpg - "Belgrade, Office Building at Sremska 5-7 by Zoran Zoran 2016 (Unsplash).jpg" (CC0) - used on bim/index.html
+arch-residential-tower-at-dusk.jpg - "Skyscraper reflections (Unsplash).jpg" (CC0) - used on bim/index.html
+arch-stone-house-among-tall-trees.jpg - "House in forest (Unsplash).jpg" (CC0) - used on bim/architectural-bim/architectural-3d-modeling/index.html
+arch-tall-tower-viewed-from-its-base.jpg - "Gray skyscraper facade (Unsplash).jpg" (CC0) - used on bim/architectural-bim/architectural-drawings-documentation/index.html
+arch-three-storey-office-building-with-landscaping.jpg - "Imos Zentrale.jpg" (CC0) - used on bim/structural-bim/lod-100-500/lod-100-conceptual/index.html
+arch-white-industrial-era-building-beside-water.jpg - "Rootes Maidstone building.jpg" (CC0) - used on bim/structural-bim/lod-100-500/index.html
+conc-aerial-view-of-foundation-slabs.jpg - "Foundation formwork.webp" (CC0) - used on bim/structural-bim/concrete-steel-structures/index.html
+conc-bundled-reinforcement-stored-on-site.jpg - "2013.06 - 'Street still-life of piles of reinforcement bars', in concrete and iron struts at the metro construction Vijzelgracht in Amsterdam; urban photography in the Netherlands, Fons Heijnsbroek (10351027425).jpg" (CC0) - used on bim/structural-bim/structural-drawings-boqs/index.html
+conc-concrete-being-placed-into-footing-forms.jpg - "Pouring Concrete for New Office Footing (4887860815).jpg" (Public domain) - used on bim/structural-bim/index.html
+conc-concrete-pump-boom-over-wall-formwork.jpg - "Construction site with concrete pump truck.JPG" (Public domain) - used on bim/structural-bim/rebar-modeling-detailing/index.html
+conc-concrete-slab-pour-with-a-pump-truck.jpg - "US Navy 050331-N-3113G-025 Seabees assigned to Naval Mobile Construction Battalion Four Zero (NMCB-40), Detachment Sasebo, and Japanese contractors pour and smooth-out concrete.jpg" (Public domain) - used on bim/structural-bim/concrete-steel-structures/index.html
+conc-crew-placing-concrete-along-a-street-edge.jpg - "Construction workers are a familiar site in Crystal City, Virginia, in 2019, by Carol M. Highsmith, 2019, from the Library of Congress - master-pnp-highsm-61600-61698a.tif" (CC0) - used on bim/structural-bim/concrete-steel-structures/index.html
+conc-dense-shoring-and-scaffolding-supports.jpg - "Construction scaffolding of metal and wood, at the building site of area Oosterdokseiland; free photo Amsterdam by Fons Heijnsbroek, April 2010.tif" (CC0) - used on bim/structural-bim/structural-drawings-boqs/index.html
+conc-gantry-frames-over-a-bridge-deck.jpg - "Precast Concrete Decks (16617687108).jpg" (Public domain) - used on bim/structural-bim/rebar-modeling-detailing/index.html
+conc-precast-concrete-beams-in-a-yard.jpg - "Concrete square piles.jpg" (CC0) - used on bim/structural-bim/structural-3d-modeling/index.html
+conc-propped-wall-formwork-panels.jpg - "Formwork Destil to Romania..JPG" (Public domain) - used on bim/structural-bim/rebar-modeling-detailing/index.html
+conc-stacked-precast-concrete-floor-slabs.jpg - "Precast wall.jpg" (Public domain) - used on bim/structural-bim/index.html
+conc-two-workers-fixing-slab-reinforcement.jpg - "Michigan Civil Engineers support projects in Latvia as part of annual DFT (4470439).jpg" (Public domain) - used on bim/structural-bim/structural-3d-modeling/index.html
+conc-worker-tying-column-reinforcement.jpg - "US Navy 070723-F-8678B-072 Builder 1st Class Phillip Brewer ties a reinforcement bar into the concrete roof of the mechanical shop project at Orote Point Quarry.jpg" (Public domain) - used on bim/structural-bim/index.html
+draw-blueprint-construction-drawing.jpg - "Blauwdruk van de werkplaats en het waskot van het kasteel van Zonnebeke (MZ 09193).jpg" (Public domain) - used on bim/structural-bim/structural-drawings-boqs/index.html
+draw-blueprint-elevation-of-a-building-facade.jpg - "Blauwdruk van de rechterkant van de achtergevel van het kasteel van Zonnebeke (MZ 09189).jpg" (Public domain) - used on bim/architectural-bim/architectural-drawings-documentation/index.html
+draw-blueprint-of-building-sections.jpg - "Architectural drawing from the Engetrim archive, ref. obj-0000187.jpg" (CC0) - used on bim/mep-services/shop-drawings-documentation/index.html
+draw-cad-screen-showing-a-3d-mechanical-assembly.jpg - "INOVATE User Interface.jpg" (CC0) - used on bim/structural-bim/cad-to-bim/bim-data-enrichment/index.html
+draw-cad-screen-showing-a-wireframe-part.jpg - "MastercamX4.jpg" (CC0) - used on bim/structural-bim/cad-to-bim/index.html
+draw-roof-plan-and-roof-truss-plan-drawing.jpg - "Building 43 (Old Rain Shed), Roof Plan, Roof Truss Plan - Hawaii Volcanoes National Park Water Collection System, Hawaii Volcanoes National Park, Volcano, Hawaii County, HI HAER HI-76 (sheet 4 of 40).tif" (Public domain) - used on bim/structural-bim/cad-to-bim/2d-3d-cad-conversion/index.html
+elec-array-of-solar-panels.jpg - "SolarCellPanel.jpg" (CC0) - used on bim/mep-services/index.html
+elec-cable-drums-delivered-to-site.jpg - "Construction site with large wooden cable drums and orange conduit for fibre-optic installation, Germany.jpg" (CC0) - used on bim/mep-services/shop-drawings-documentation/index.html
+elec-electrical-distribution-board-with-circuit-breakers.jpg - "Модульные блоки защиты российских брендов.jpg" (CC0) - used on bim/mep-services/electrical-power-lighting-modeling/index.html
+elec-electricity-meters-and-wiring-on-a-wall.jpg - "Distribution board and wall in workshop.jpg" (Public domain) - used on bim/mep-services/index.html
+elec-installers-fitting-rooftop-solar-panels.jpg - "Installing Solar Panels (7336033672).jpg" (Public domain) - used on bim/mep-services/shop-drawings-documentation/index.html
+elec-solar-panel-with-its-junction-box.jpg - "Solar panel.jpg" (Public domain) - used on bim/mep-services/electrical-power-lighting-modeling/index.html
+elec-technician-rewinding-an-electric-motor.jpg - "Electrician's Mate 3rd Class Eric Anderson rewiring the coils of a motor.jpg" (Public domain) - used on bim/mep-services/electrical-power-lighting-modeling/index.html
+elec-technician-working-on-a-wall-mounted-electrical-box.jpg - "Electricians fixing electricity meter 5.jpg" (CC0) - used on bim/mep-services/electrical-power-lighting-modeling/index.html
+elec-two-technicians-checking-a-control-panel.jpg - "US Navy 110429-N-RC734-027 Interior Communications Electrician 2nd Class Zachariah Deaver, left, trains Electrician's Mate Fireman Jermichael McDuf.jpg" (Public domain) - used on bim/mep-services/shop-drawings-documentation/index.html
+exist-historic-building-wrapped-in-scaffold-netting.jpg - "2016.04 - Amsterdam photo of the renovation of an old building complex at the street Conradstraat in Amsterdam - geotagged free urban picture, in public domain Commons; Dutch photography, Fons Heijnsbroek, The Netherlands (26232098676).jpg" (CC0) - used on bim/structural-bim/scan-to-bim/as-built-models/index.html
+exist-inspection-of-old-roof-timbers.jpg - "USACE construction mission in Poland supports USAG Poland with improvements at Camp K (9170603).jpg" (Public domain) - used on bim/structural-bim/lod-100-500/lod-500-as-built/index.html
+exist-inspector-looking-up-inside-a-bare-building-shell.jpg - "Army engineers construct projects at Suwon Air Base, South Korea (8712814).jpg" (Public domain) - used on bim/structural-bim/cad-to-bim/bim-data-enrichment/index.html
+exist-interior-works-with-a-mobile-scaffold-tower.jpg - "USACE manages construction on small arms simulator in Israel (5366228745).jpg" (Public domain) - used on bim/structural-bim/cad-to-bim/index.html
+exist-mural-restoration-from-a-scaffold.jpg - "Restoration of Aquatic Park Bathhouse Building WPA Murals, San Francisco Maritime National Historical Park, 2010 (df43d508-5914-4afb-8ac5-62bec4a49d94).jpg" (Public domain) - used on bim/structural-bim/scan-to-bim/index.html
+exist-old-foundations-being-underpinned.jpg - "2012.08 - 'Concrete & old brick foundation under Central Station Amsterdam', urban photo of construction activities, Fons Heijnsbroek (12101703396).jpg" (CC0) - used on bim/structural-bim/lod-100-500/lod-500-as-built/index.html
+exist-old-glasshouse-facade.jpg - "Vintage Green House (Unsplash).jpg" (CC0) - used on bim/structural-bim/cad-to-bim/standards-deliverables/index.html
+exist-painters-working-from-a-scaffold.jpg - "Miller Barn Restoration (Week 1) (48726379423).jpg" (Public domain) - used on bim/structural-bim/scan-to-bim/as-built-models/index.html
+exist-survey-inside-an-older-building.jpg - "USACE construction mission in Poland supports USAG Poland with improvements at Camp K (9170621).jpg" (Public domain) - used on bim/structural-bim/cad-to-bim/2d-3d-cad-conversion/index.html
+exist-timber-barn-being-repainted-from-scaffolding.jpg - "Miller Barn Restoration (Week 1) (48726884872).jpg" (Public domain) - used on bim/structural-bim/scan-to-bim/existing-condition-documentation/index.html
+exist-worker-on-a-ladder-repairing-stonework.jpg - "Renovation works at the former tram-depot in Amsterdam Old-West, district Kinkerbuurt - Renovatiewerkzaamheden aan de oude tram-remise in de Kinkerbuurt, in Amsterdam Oud-West, 2014.jpg" (CC0) - used on bim/structural-bim/scan-to-bim/index.html
+exist-workers-on-a-scaffolded-facade.jpg - "US Navy 100319-N-3283P-002 Contract Japanese workers remove scaffolding after cleaning and painting the facade of the Commander, Fleet Activities Yokosuka headquarters building.jpg" (Public domain) - used on bim/structural-bim/cad-to-bim/modeling-documentation/index.html
+exist-workers-restoring-an-arched-entrance.jpg - "Renovations works at the former tram-depot in Amsterdam Old-West, district Kinkerbuurt - Renovatiewerkzaamheden aan de oude tram-remise in de Kinkerbuurt, in Amsterdam Oud-West, 2014.jpg" (CC0) - used on bim/structural-bim/scan-to-bim/existing-condition-documentation/index.html
+fab-hands-checking-a-part-with-a-dial-gauge.jpg - "Instructors enhance capability to fly, fight and win 120410-F-VS478-017.jpg" (Public domain) - used on bim/structural-bim/lod-100-500/lod-400-fabrication/index.html
+fab-machinist-measuring-a-part-on-a-lathe.jpg - "USS Ronald Reagan (CVN 76) Sailors fabricate parts in machine repair shop (8454115).jpg" (Public domain) - used on engineering-services.html
+fab-technician-assembling-a-ribbed-metal-panel.jpg - "Manufacturing and testing the first in a series of initial weld confidence articles for the Exploration Upper Stage (EUS) (MAF 20210209 EUS testpanels 001).jpg" (Public domain) - used on bim/structural-bim/tekla-steel-detailing/steel-connection-detailing/index.html
+fab-technician-drilling-a-fastener-line-on-a-large-panel.jpg - "Exploration Upper Stage (EUS) Panel Test Weld (MAF 20210209 EUS testpanels16).jpg" (Public domain) - used on bim/structural-bim/tekla-steel-detailing/index.html
+fab-torch-cutting-a-steel-plate.jpg - "Welder at work (Unsplash).jpg" (CC0) - used on supplier-quality-and-development.html
+fab-welder-with-blue-arc-and-sparks.jpg - "Air Force welder.jpg" (Public domain) - used on bim/structural-bim/lod-100-500/lod-400-fabrication/index.html
+fab-welder-working-on-a-steel-hull.jpg - "Welder in a workshop (Unsplash).jpg" (CC0) - used on engineering-services.html
+hvac-air-handling-unit-casing-with-access-hatches.jpg - "HVAC Air Handler Unit, pic3.JPG" (CC0) - used on bim/mep-services/index.html
+hvac-fan-and-ductwork-in-a-plant-room.jpg - "Air Handler Unit aanzuiging.JPG" (CC0) - used on bim/mep-services/mechanical-hvac-modeling/index.html
+hvac-large-air-handling-unit-being-lifted-into-place.jpg - "130420-F-ZZ999-101 (15718415681), rooftop HVAC.jpg" (Public domain) - used on bim/mep-services/index.html
+hvac-rooftop-air-conditioning-unit.jpg - "Rooftop Packaged Units.JPG" (Public domain) - used on bim/mep-services/mechanical-hvac-modeling/index.html
+hvac-row-of-air-handling-units-in-a-plant-room.jpg - "HVAC Air Handler Unit, pic2.JPG" (CC0) - used on bim/mep-services/coordination-clash-detection/index.html
+int-bright-living-room-with-timber-floor.jpg - "Living room (Unsplash).jpg" (CC0) - used on bim/architectural-bim/interior-exterior-modeling/index.html
+int-large-timber-finished-recreation-room.jpg - "Modern wooden house interior (Unsplash).jpg" (CC0) - used on bim/architectural-bim/visualization-rendering/index.html
+int-long-hall-with-timber-floor-and-tall-windows.jpg - ""Untitled" (Loverboy), Felix Gonzalez-Torres Dia 3.jpg" (Public domain) - used on bim/architectural-bim/visualization-rendering/index.html
+int-meeting-room-with-a-long-table-and-tall-windows.jpg - "Small conference room (Unsplash).jpg" (CC0) - used on bim/architectural-bim/visualization-rendering/index.html
+int-public-atrium-floor-seen-from-above.jpg - "People walking around art museum (Unsplash).jpg" (CC0) - used on bim/architectural-bim/interior-exterior-modeling/index.html
+int-ribbed-white-atrium-roof-over-a-concourse.jpg - "Modern transportation hub (Unsplash).jpg" (CC0) - used on bim/architectural-bim/interior-exterior-modeling/index.html
+int-staircase-seen-through-an-opening-in-a-white-wall.jpg - "White staircase (Unsplash).jpg" (CC0) - used on bim/architectural-bim/interior-exterior-modeling/index.html
+int-white-interior-with-strip-lighting-and-a-doorway.jpg - "White passage leading to hallway (Unsplash).jpg" (CC0) - used on bim/architectural-bim/visualization-rendering/index.html
+log-aerial-view-of-a-container-port.jpg - "Aerial photograph of the Port of Miami Container Port.jpg" (Public domain) - used on global-sourcing.html
+log-container-ship-under-quay-cranes.jpg - "Container terminal. Port of Melbourne. (21891290959).jpg" (CC0) - used on services.html
+log-container-terminal-beside-the-water.jpg - "PASSAT SPRING Container Ship (18671362921).jpg" (CC0) - used on services.html
+log-loaded-container-vessel-in-harbour.jpg - "Camaro (ship, 1985) ENI 02317558, Camaro I (ship, 1999) ENI 02324415, Camaro X (ship, 2008) ENI 02330957. Camaro IX (ship, 2008) ENI 02331467 Port of Rotterdam.JPG" (Public domain) - used on global-sourcing.html
+log-quay-cranes-unloading-a-ship.jpg - "Port of Savannah Non-Intrusive Inspections (NII) and Cargo Operations (53069306863).jpg" (Public domain) - used on services.html
+pipe-boiler-and-connected-pipework.jpg - "Boiler room, Hikitia.jpg" (CC0) - used on bim/mep-services/coordination-clash-detection/index.html
+pipe-copper-pipework-manifold-with-valves.jpg - "23 0047959 Convair Negative Image - Pipes with valves (53822078669).jpg" (Public domain) - used on bim/mep-services/plumbing-fire-fighting-modeling/index.html
+pipe-plant-room-pipework-with-gauges-and-valves.jpg - "Just part of the complex network of pipes managing the flow of geothermal water into the house for heating, etc. Lots of knobs and dials and valves, (3005416194).jpg" (CC0) - used on bim/mep-services/plumbing-fire-fighting-modeling/index.html
+site-aerial-view-of-a-building-under-construction-in-snow.jpg - "Kuviomarssi 2 Oulu 20251123 02.jpg" (CC0) - used on bim/mep-services/coordination-clash-detection/index.html
+site-aerial-view-of-a-dense-construction-site.jpg - "View Above Construction Site (Unsplash).jpg" (CC0) - used on bim/architectural-bim/architectural-3d-modeling/index.html
+site-aerial-view-of-construction-beside-brick-buildings.jpg - "Tiima Myllytulli Oulu 20250802 02.jpg" (CC0) - used on bim/structural-bim/lod-100-500/lod-350-construction/index.html
+site-aerial-view-of-cranes-over-a-housing-site.jpg - "Tower crane aerial 02.jpg" (CC0) - used on bim/structural-bim/tekla-steel-detailing/fabrication-drawings/index.html
+site-building-site-with-piling-rigs-and-steelwork.jpg - "2007.06 - 'A close-up view in the excavation' - Amsterdam photos and pictures, Oosterdok Docklands with pile plants - on the background the Municipal Library, O.B.A.; Dutch city + geotag, Fons Heijnsbroek, The Netherlands (11292147744).jpg" (CC0) - used on bim/structural-bim/lod-100-500/lod-350-construction/index.html
+site-building-under-construction-with-a-crane-and-site-staff.jpg - "USACE continues construction on USAREUR command, battle center (5367697542).jpg" (Public domain) - used on bim/architectural-bim/design-coordination/index.html
+site-construction-site-with-cranes-and-stacked-materials.jpg - "Constructions and scaffolding at the Oosterdokseiland, Amsterdam-Centrum.jpg" (CC0) - used on bim/structural-bim/lod-100-500/lod-300-detailed/index.html
+site-crane-above-a-large-concrete-dam-structure.jpg - "Construction site on a dam (Unsplash).jpg" (CC0) - used on bim/structural-bim/lod-100-500/index.html
+site-crane-truck-delivering-to-a-house-build.jpg - "Chantier de maçonnerie à Strasbourg.jpg" (CC0) - used on bim/structural-bim/tekla-steel-detailing/index.html
+site-drilling-rig-on-a-foundation-site.jpg - "2025 - free download photo Amsterdam high resolution - a construction site with workers and rusty piles, pipes and equipment for pile driving in the wet grounds as foundation for future building; street photography, Fons Heijnsbroek.tif" (CC0) - used on bim/structural-bim/lod-100-500/lod-350-construction/index.html
+site-excavator-working-on-an-earth-slope.jpg - "Corps reps inspect the levee construction site near River Park (9304671170).jpg" (Public domain) - used on bim/mep-services/coordination-clash-detection/index.html
+site-group-of-cranes-on-a-waterfront-development.jpg - "Amsterdam photo of construction cranes 2016, free download; view on the construction sites of the future Pontsteiger and residential area Houthavens. Fons Heijnsbroek, street photography of The Netherlands in high resolution; free image.tif" (CC0) - used on bim/structural-bim/lod-100-500/lod-300-detailed/index.html
+site-red-cranes-above-new-housing-blocks.jpg - "Tower crane aerial 01.jpg" (CC0) - used on bim/structural-bim/tekla-steel-detailing/index.html
+site-single-tower-crane-against-a-blue-sky.jpg - "Construction crane rebuilding Australian Embassy.jpg" (CC0) - used on bim/structural-bim/tekla-steel-detailing/steel-connection-detailing/index.html
+site-site-engineer-on-prepared-earthworks.jpg - "Army engineers place concrete for new roundabout on Camp Humphreys, South Korea (8727269).jpg" (Public domain) - used on bim/structural-bim/lod-100-500/lod-350-construction/index.html
+site-site-visitors-beside-a-building-with-scaffolding.jpg - "USACE manages construction on small arms simulator in Israel (5366230583).jpg" (Public domain) - used on bim/structural-bim/tekla-steel-detailing/fabrication-drawings/index.html
+site-tower-crane-jibs-against-the-sky.jpg - "Tower Crane Orange Hook.jpg" (CC0) - used on bim/structural-bim/tekla-steel-detailing/erection-drawings/index.html
+site-tower-crane-over-a-city-construction-site.jpg - "2005.04 - Amsterdam photo of a overview of a building pit Oosterdok in Amsterdam, 2005; view over the construction site near Central StationDutch city photo + geotag, Fons Heijnsbroek, The Netherlands (27440032866).jpg" (CC0) - used on bim/architectural-bim/design-coordination/index.html
+site-urban-construction-works-beside-existing-buildings.jpg - "2015.04 - Amsterdam, photo of a building site - An excavation at the Sarphatistraat for a new hotel; a geotagged free urban picture, in public domain Commons CCO; city photography by Fons Heijnsbroek, The Netherlands (16912599170).jpg" (CC0) - used on bim/structural-bim/lod-100-500/lod-300-detailed/index.html
+steel-cranes-lifting-steel-arch-members.jpg - "Whittier Bridge Arch Steel Erection at Night (17636361820).jpg" (Public domain) - used on bim/structural-bim/tekla-steel-detailing/erection-drawings/index.html
+steel-fabricated-steel-frame-loaded-for-transport.jpg - "Alshaheen steel & welding llc steel work image4.jpg" (CC0) - used on bim/structural-bim/tekla-steel-detailing/fabrication-drawings/index.html
+steel-geometric-view-of-a-steel-staircase.jpg - "Winding industrial stairs (Unsplash).jpg" (CC0) - used on bim-tekla-services.html
+steel-mobile-crane-placing-steel-on-a-building-frame.jpg - "Steel Composite Beam.jpg" (Public domain) - used on bim-tekla-services.html
+steel-multi-storey-steel-frame-under-construction.jpg - "St. Vincent Hospital Construction, Billings MT, 2026.jpg" (CC0) - used on bim/structural-bim/tekla-steel-detailing/index.html
+steel-rooftop-steel-framing-in-a-city-block.jpg - "AC Marriott Construction, Billings MT, 2026.jpg" (CC0) - used on bim/structural-bim/tekla-steel-detailing/fabrication-drawings/index.html
+steel-rows-of-rolled-steel-sections.jpg - "I-beam raw material at WP Welding 5.jpg" (CC0) - used on bim/structural-bim/structural-3d-modeling/index.html
+steel-stacked-steel-h-sections-with-tags.jpg - "I-beam raw material at WP Welding 3.jpg" (CC0) - used on bim/structural-bim/tekla-steel-detailing/steel-connection-detailing/index.html
+steel-steel-roof-trusses-being-erected.jpg - "Steel frame erection at GLX Vehicle Maintenance Facility, May 2020.jpg" (Public domain) - used on bim/structural-bim/tekla-steel-detailing/erection-drawings/index.html
+survey-3d-point-cloud-of-a-building.jpg - "Accurate As-Built BIM Modeling for Complex Mechanical Spaces.png" (CC0) - used on bim/structural-bim/scan-to-bim/point-cloud-processing/index.html
+survey-close-up-of-a-survey-instrument-tribrach.jpg - "Tribrach for surveying instruments.JPG" (Public domain) - used on bim/structural-bim/scan-to-bim/3d-laser-scanning/index.html
+survey-level-on-a-tripod-at-an-excavation.jpg - "French archaeologists at work 2015 Pompeii.jpg" (CC0) - used on bim/structural-bim/scan-to-bim/point-cloud-processing/index.html
+survey-two-total-stations-set-up-on-tripods.jpg - "Surveying prism and total station, for land surveying, in Shibuya-ku.jpg" (CC0) - used on bim/structural-bim/scan-to-bim/3d-laser-scanning/index.html
+team-engineers-observing-concrete-works.jpg - "Army engineers place concrete for new roundabout on Camp Humphreys, South Korea (8727271).jpg" (Public domain) - used on bim/structural-bim/cad-to-bim/standards-deliverables/index.html
+team-person-working-on-a-laptop-in-a-shared-office.jpg - "Desks in an open office space (Unsplash).jpg" (CC0) - used on bim/architectural-bim/architectural-drawings-documentation/index.html
+team-site-team-looking-over-a-printed-photograph.jpg - "KDA returns home for FEMA meeting, tours local project (16779253556).jpg" (Public domain) - used on bim/architectural-bim/design-coordination/index.html
+team-two-people-checking-papers-on-site.jpg - "Megan Mailloux and Gus Meneses reviewing construction plans (5413351220).jpg" (Public domain) - used on bim/structural-bim/cad-to-bim/modeling-documentation/index.html
+team-workstation-with-monitors-and-a-laptop.jpg - "Home-made CAD workstation.jpg" (Public domain) - used on bim/architectural-bim/design-coordination/index.html
+int-library-hall-with-stone-arches.jpg - "Conference room behind glass (Unsplash).jpg" (CC0) - used on bim/structural-bim/scan-to-bim/3d-laser-scanning/index.html

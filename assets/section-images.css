@@ -1,0 +1,4 @@
+/* Wide section photo for pages that do not load bim-services.css */
+#main figure.am-wide { width: 100%; max-width: 1100px; margin: 40px auto 0 !important; padding: 0; }
+.am-wide img { display: block; width: 100%; height: auto; aspect-ratio: 21 / 9; object-fit: cover; border-radius: 16px; box-shadow: 0 20px 50px rgba(32, 2, 51, .12); }
+@media (max-width: 900px) { .am-wide img { aspect-ratio: 4 / 3; } }
