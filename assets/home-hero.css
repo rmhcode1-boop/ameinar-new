@@ -92,6 +92,12 @@
 .ameinar-intro-eyebrow { display: block; margin-bottom: 10px; color: #FF5E5E; font-size: 15px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; }
 .ameinar-intro h1 { margin: 0; color: #200233; font-size: clamp(28px, 3.2vw, 42px); font-weight: 600; line-height: 1.4; }
 .ameinar-intro p { margin: 0; color: #757575; font-size: clamp(15px, 1.2vw, 18px); line-height: 1.8; }
-@media (max-width: 767px) { .ameinar-intro { grid-template-columns: 1fr; } }
 .ameinar-intro { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); }
 .ameinar-intro h1 { font-size: clamp(26px, 2.5vw, 36px); line-height: 1.45; }
+/* phones: stack heading and paragraph. Keep this after the rules above so it wins. */
+@media (max-width: 767px) {
+  .ameinar-intro { grid-template-columns: minmax(0, 1fr); gap: 40px; padding-bottom: 44px; }
+  .ameinar-intro-eyebrow { font-size: 13px; }
+  .ameinar-intro h1 { font-size: clamp(27px, 7.8vw, 32px); }
+  .ameinar-intro p { font-size: 16px; line-height: 1.65; }
+}

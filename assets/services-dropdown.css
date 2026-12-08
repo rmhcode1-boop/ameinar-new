@@ -50,3 +50,31 @@
 
 /* only one dropdown arrow beside "Services" (hide the theme's thin one) */
 .ameinar-dd > a > span::after { display: none !important; }
+
+/* Mobile drawer: collapsible sub menus with arrows */
+.am-sub-toggle { display: none; }
+.mobile-menu li.menu-item-has-children { position: relative; }
+.mobile-menu li.menu-item-has-children > a { display: block; padding-right: 64px !important; }
+.mobile-menu li.menu-item-has-children > a::before,
+.mobile-menu li.menu-item-has-children > a::after,
+.mobile-menu li.menu-item-has-children > a > span::after { display: none !important; }
+.mobile-menu li.menu-item-has-children > .am-sub-toggle {
+  position: absolute; top: 0; right: 0; z-index: 2; display: flex; align-items: center; justify-content: center;
+  width: 56px; height: 50px; margin: 0; padding: 0; border: 0; border-radius: 0; background: transparent; box-shadow: none; color: #200233; cursor: pointer;
+}
+.mobile-menu li.menu-item-has-children > .am-sub-toggle::before {
+  content: ""; width: 8px; height: 8px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-2px) rotate(45deg); transition: transform .2s;
+}
+.mobile-menu li.am-open > .am-sub-toggle::before { transform: translateY(2px) rotate(225deg); }
+html[data-theme] .mobile-menu li.menu-item-has-children > .am-sub-toggle { color: var(--th-ink); background: transparent; }
+.mobile-menu li > a, .mobile-menu li > a span { white-space: normal !important; }
+.mobile-menu ul.wdt-primary-nav li:not(.close-nav) > a { height: auto; min-height: 50px; padding-top: 13px !important; padding-bottom: 13px !important; line-height: 24px !important; }
+.mobile-menu ul.wdt-primary-nav li > ul.sub-menu {
+  position: static !important; display: none !important; width: 100% !important; height: auto !important; max-height: none; overflow: visible !important;
+  margin: 0 !important; padding: 0 !important; opacity: 1 !important; visibility: visible !important; transform: none !important; box-shadow: none !important;
+}
+.mobile-menu ul.wdt-primary-nav li.am-open > ul.sub-menu { display: block !important; }
+.mobile-menu ul.wdt-primary-nav ul.sub-menu > li > a { padding-left: 32px !important; font-size: 15px; }
+.mobile-menu ul.wdt-primary-nav ul.sub-menu ul.sub-menu > li > a { padding-left: 48px !important; font-size: 14px; }
+.mobile-menu ul.wdt-primary-nav ul.sub-menu ul.sub-menu ul.sub-menu > li > a { padding-left: 64px !important; }
+.mobile-menu ul.wdt-primary-nav { overflow-x: hidden; overflow-y: auto; }
