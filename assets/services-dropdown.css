@@ -52,14 +52,14 @@
 .ameinar-dd > a > span::after { display: none !important; }
 
 /* Mobile drawer: collapsible sub menus with arrows */
-.am-sub-toggle { display: none; }
+.wdt-primary-nav .am-sub-toggle { display: none !important; }
 .mobile-menu li.menu-item-has-children { position: relative; }
 .mobile-menu li.menu-item-has-children > a { display: block; padding-right: 64px !important; }
 .mobile-menu li.menu-item-has-children > a::before,
 .mobile-menu li.menu-item-has-children > a::after,
 .mobile-menu li.menu-item-has-children > a > span::after { display: none !important; }
 .mobile-menu li.menu-item-has-children > .am-sub-toggle {
-  position: absolute; top: 0; right: 0; z-index: 2; display: flex; align-items: center; justify-content: center;
+  position: absolute; top: 0; right: 0; z-index: 2; display: flex !important; align-items: center; justify-content: center;
   width: 56px; height: 50px; margin: 0; padding: 0; border: 0; border-radius: 0; background: transparent; box-shadow: none; color: #200233; cursor: pointer;
 }
 .mobile-menu li.menu-item-has-children > .am-sub-toggle::before {
