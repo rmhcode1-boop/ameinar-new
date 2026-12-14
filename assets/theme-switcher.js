@@ -21,12 +21,10 @@
     { id: 'charcoal', label: 'Charcoal & Copper', icon: DROP }
   ];
 
-  function stored() {
-    try {
-      var t = localStorage.getItem(KEY);
-      return THEMES.some(function (x) { return x.id === t; }) ? t : 'normal';
-    } catch (e) { return 'normal'; }
-  }
+  /* The site uses one fixed colour theme (Navy & Teal) for everyone. The theme
+     picker is not built; the other palettes stay in themes.css unused. */
+  var FIXED = 'navyteal';
+  function stored() { return FIXED; }
 
   function setAttr(theme) {
     if (theme === 'normal') root.removeAttribute('data-theme');
@@ -233,14 +231,12 @@
   }
 
   function init() {
-    build();
-    apply(stored(), false);
+    apply(FIXED, false);
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 
   /* keep other open tabs and back/forward-cached pages in step */
-  window.addEventListener('storage', function (e) { if (e.key === KEY) apply(stored(), true); });
   window.addEventListener('pageshow', function (e) { if (e.persisted) apply(stored(), false); });
 })();

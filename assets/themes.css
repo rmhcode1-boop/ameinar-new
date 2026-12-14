@@ -434,3 +434,40 @@ html[data-theme] :is(section, .elementor-widget-wrap, .elementor-container)[data
 }
 html[data-theme] :is(section, .elementor-widget-wrap, .elementor-container)[data-th-bg^="acc"] * { color: #ffffff !important; }
 html[data-theme] :is(section, .elementor-widget-wrap, .elementor-container)[data-th-bg^="acc"] :is(h1, h2, h3, h4, h5, h6) { color: var(--th-deep-acc) !important; }
+
+/* ---------- header: navy bar with white lettering ---------- */
+html[data-theme] #header .elementor-element-d5cba64 {
+  background-color: #0e1f47 !important;
+  background-image: linear-gradient(100deg, #0e1f47 0%, #1b356f 100%) !important;
+  border-bottom: 3px solid var(--th-bright);
+}
+html[data-theme] #header .wdt-primary-nav > li > a,
+html[data-theme] #header .wdt-primary-nav > li > a span,
+html[data-theme] #header .wdt-content-title,
+html[data-theme] #header .wdt-content-title a,
+html[data-theme] #header .wdt-content-subtitle,
+html[data-theme] #header .wdt-content-subtitle a,
+html[data-theme] #header .menu-trigger,
+html[data-theme] #header .menu-trigger span { color: #ffffff !important; }
+html[data-theme] #header .wdt-primary-nav > li > a:hover,
+html[data-theme] #header .wdt-primary-nav > li > a:hover span { color: var(--th-deep-acc) !important; }
+html[data-theme] #header .wdt-content-icon svg { color: #ffffff !important; fill: #ffffff !important; }
+html[data-theme] #header .menu-trigger i,
+html[data-theme] #header .menu-trigger i::before,
+html[data-theme] #header .menu-trigger i::after { background-color: #ffffff !important; }
+/* the logo is a coloured image; turn it white on the dark bar */
+html[data-theme] #header .wdt-logo-container img { filter: brightness(0) invert(1); }
+html[data-theme] #header .wdt-primary-nav > li.current-menu-item > a::before,
+html[data-theme] #header .wdt-primary-nav > li.current_page_item > a::before { background-color: var(--th-deep-acc) !important; }
+
+/* ---------- tighter gaps between sections ---------- */
+html[data-theme] .bim-section { padding-top: clamp(40px, 5vw, 68px); padding-bottom: clamp(40px, 5vw, 68px); }
+html[data-theme] .svc-section,
+html[data-theme] .sq-section { padding-top: clamp(44px, 5.5vw, 76px); padding-bottom: clamp(44px, 5.5vw, 76px); }
+html[data-theme] .who-section { padding-bottom: 56px !important; }
+html[data-theme] .elementor-element-39f0a5b { padding-bottom: 24px !important; }
+html[data-theme] .elementor-element-205c227,
+html[data-theme] .elementor-element-d5fc08c { padding-bottom: 56px !important; }
+html[data-theme] .vm-section { padding-top: 60px !important; padding-bottom: 60px !important; background-color: var(--th-alt) !important; }
+html[data-theme="navyteal"] .elementor-element-18c1088,
+html[data-theme="navyteal"] .elementor-element-2636236 { padding-top: 70px !important; padding-bottom: 70px !important; }
