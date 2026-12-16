@@ -15,3 +15,12 @@ services-images/
 
 .vercel
 .env*
+
+# Couch CMS: secrets, client uploads and generated files stay out of git
+couch/config.php
+couch/uploads/image/*
+!couch/uploads/image/.gitkeep
+couch/uploads/.thumbs/
+couch/cache/*
+!couch/cache/.gitkeep
+*.sql
