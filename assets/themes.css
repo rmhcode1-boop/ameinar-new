@@ -455,8 +455,8 @@ html[data-theme] #header .wdt-content-icon svg { color: #ffffff !important; fill
 html[data-theme] #header .menu-trigger i,
 html[data-theme] #header .menu-trigger i::before,
 html[data-theme] #header .menu-trigger i::after { background-color: #ffffff !important; }
-/* the logo is a coloured image; turn it white on the dark bar */
-html[data-theme] #header .wdt-logo-container img { filter: brightness(0) invert(1); }
+/* the logo keeps its own colours, no box behind it */
+html[data-theme] #header .wdt-logo-container img { filter: none; background: none; padding: 0; border-radius: 0; }
 html[data-theme] #header .wdt-primary-nav > li.current-menu-item > a::before,
 html[data-theme] #header .wdt-primary-nav > li.current_page_item > a::before { background-color: var(--th-deep-acc) !important; }
 
