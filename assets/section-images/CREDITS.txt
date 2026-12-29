@@ -125,3 +125,5 @@ team-site-team-looking-over-a-printed-photograph.jpg - "KDA returns home for FEM
 team-two-people-checking-papers-on-site.jpg - "Megan Mailloux and Gus Meneses reviewing construction plans (5413351220).jpg" (Public domain) - used on bim/structural-bim/cad-to-bim/modeling-documentation/index.html
 team-workstation-with-monitors-and-a-laptop.jpg - "Home-made CAD workstation.jpg" (Public domain) - used on bim/architectural-bim/design-coordination/index.html
 int-library-hall-with-stone-arches.jpg - "Conference room behind glass (Unsplash).jpg" (CC0) - used on bim/structural-bim/scan-to-bim/3d-laser-scanning/index.html
+who-welder-at-work.jpg - "Automotive Welder (Unsplash).jpg" (CC0) - used on about-us.html
+who-drafting-room.jpg - "Drafting Table in Upper Planting Department (f1833385-155d-451f-673e-075a53a489a1).jpg" (Public domain) - used on about-us.html
