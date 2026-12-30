@@ -435,10 +435,11 @@ html[data-theme] :is(section, .elementor-widget-wrap, .elementor-container)[data
 html[data-theme] :is(section, .elementor-widget-wrap, .elementor-container)[data-th-bg^="acc"] * { color: #ffffff !important; }
 html[data-theme] :is(section, .elementor-widget-wrap, .elementor-container)[data-th-bg^="acc"] :is(h1, h2, h3, h4, h5, h6) { color: var(--th-deep-acc) !important; }
 
-/* ---------- header: navy bar with white lettering ---------- */
+/* ---------- header: white bar with navy lettering and a teal line (the multicoloured logo is clearest on white) ---------- */
 html[data-theme] #header .elementor-element-d5cba64 {
-  background-color: #0e1f47 !important;
-  background-image: linear-gradient(100deg, #0e1f47 0%, #1b356f 100%) !important;
+  background-color: #ffffff !important;
+  background-image: none !important;
+  box-shadow: 0 2px 10px rgba(14, 31, 71, .10);
   border-bottom: 3px solid var(--th-bright);
 }
 html[data-theme] #header .wdt-primary-nav > li > a,
@@ -448,17 +449,17 @@ html[data-theme] #header .wdt-content-title a,
 html[data-theme] #header .wdt-content-subtitle,
 html[data-theme] #header .wdt-content-subtitle a,
 html[data-theme] #header .menu-trigger,
-html[data-theme] #header .menu-trigger span { color: #ffffff !important; }
+html[data-theme] #header .menu-trigger span { color: #0e1f47 !important; }
 html[data-theme] #header .wdt-primary-nav > li > a:hover,
-html[data-theme] #header .wdt-primary-nav > li > a:hover span { color: var(--th-deep-acc) !important; }
-html[data-theme] #header .wdt-content-icon svg { color: #ffffff !important; fill: #ffffff !important; }
+html[data-theme] #header .wdt-primary-nav > li > a:hover span { color: #0f766e !important; }
+html[data-theme] #header .wdt-content-icon svg { color: #0e1f47 !important; fill: #0e1f47 !important; }
 html[data-theme] #header .menu-trigger i,
 html[data-theme] #header .menu-trigger i::before,
-html[data-theme] #header .menu-trigger i::after { background-color: #ffffff !important; }
+html[data-theme] #header .menu-trigger i::after { background-color: #0e1f47 !important; }
 /* the logo keeps its own colours, no box behind it */
 html[data-theme] #header .wdt-logo-container img { filter: none; background: none; padding: 0; border-radius: 0; }
 html[data-theme] #header .wdt-primary-nav > li.current-menu-item > a::before,
-html[data-theme] #header .wdt-primary-nav > li.current_page_item > a::before { background-color: var(--th-deep-acc) !important; }
+html[data-theme] #header .wdt-primary-nav > li.current_page_item > a::before { background-color: #0f766e !important; }
 
 /* ---------- tighter gaps between sections ---------- */
 html[data-theme] .bim-section { padding-top: clamp(40px, 5vw, 68px); padding-bottom: clamp(40px, 5vw, 68px); }
